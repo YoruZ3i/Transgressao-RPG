@@ -477,7 +477,7 @@ Mas para garantir…
 que nunca sejam usados.
 ___
 #### ATO VI — A VERDADE OCULTA
-(2009 – 2026)
+(2009 [21 de Novembro de 2009] – 2026)
 ___
 O conhecimento, tudo o que eu pude registrar eu registrei, tudo que eu pude fazer eu fiz, tudo o que eu pude fazer para que Kish perde-se a Guerra que estava vindo, a verdadeira Guerra que levaria para o Paranormal se transformar assim, isso era inevitável, mas o depois disso talvez não.
 
@@ -485,7 +485,7 @@ Eu encontrei a Seita das Máscaras e elas me propuseram um acordo.
 
 "Arnaldo Fritz, um homem que buscou a vida inteira pela verdade e em fim está diante dela, propusemos um acordo a ti, aceite entrar na Seitas das Máscaras e proteger o Equilíbrio que aceitaremos teu acordo."
 
-Elas já sabem o que eu vou pedir? Eu agora tenho direito a escolha? eu estou livre das Correntes? Não.. eu estou acidentado no meu fim.
+Elas já sabem o que eu vou pedir? Eu agora tenho direito a escolha? eu estou livre das Correntes? Não.. eu estou acorrentado no meu fim.
 
 A: Como eu posso parar Enkil de uma vez por todas?
 

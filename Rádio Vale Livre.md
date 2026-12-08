@@ -96,7 +96,7 @@ Aqui estão os resultados dos testes de Investigação:
 Você encontra diversos roteiros de apresentação porém um deles chama a sua atenção:
 
 **Os Desaparecimentos**
-"Hoje dia (2 meses antes da campanha) está ocorrendo uma série de desaparecimentos de animais animais domésticos ao todo foram 6 animais desaparecidos sendo eles
+"Hoje dia 9/08/2026 está ocorrendo uma série de desaparecimentos de animais animais domésticos ao todo foram 6 animais desaparecidos sendo eles
 
 Tororó – Gato – Gabriela Batista 
 Carioca – Cachorro – [[Diego 'Mula']]
@@ -149,8 +149,6 @@ Quando um ser toca este objeto e fala através dele para outras pessoas usarem e
 ___
 ##### Mesa de Controle
  Voces veem uma mesa de controle de sons, ela parece danificada porém ainda funcional.
-
-
 ___
 
 ##### As Veias de Sangue
@@ -181,7 +179,7 @@ Você sente os seus piores sentimentos tentando te dominar.. (Vontade DT 20).
 Você consegue manter os seus sentimentos reprimidos.. mas você sente uma angústia um vislumbre de um coração pulsando, você se sente conectado, interligado em uma teia, em um sistema.. um sistema nervoso, a rádio está trazendo esses sentimentos a tona e você sabe.. eles querem que todos sintam está infinidade.
 
 **Caso não Passe**
-Os seus sentimentos te consomem, você está conectado com a Rádio, com tudo, com o verdadeiro mar de sangue, você sabe, a cidade vai ser mergulhada em uma fração dele.. tudo para o Grande Palco... você sente seu corpo formigar, você se ver em uma memória.. me descreve o seu maior arrependimento.. (após a descrição) você perde 6 pontos de Sanidade (atual e máxima), você sente tudo, isso se repetindo infinitas vezes, mas a alguém na cidade que pode retirar este Fardo, você sabe disso.. você já até sabe onde encontrá-lo...
+Os seus sentimentos te consomem, você está conectado com a Rádio, com tudo, com o verdadeiro mar de sangue, você sabe, a cidade vai ser mergulhada em uma fração dele.. tudo para o Grande Palco... você sente seu corpo formigar, você se ve em uma memória.. me descreve o seu maior arrependimento.. (após a descrição) você perde 6 pontos de Sanidade (atual e máxima), você sente tudo, isso se repetindo infinitas vezes, mas a alguém na cidade que pode retirar este Fardo, você sabe disso.. você já até sabe onde encontrá-lo...
 ___
 ##### Cristais de Sangue
 Vocês veem cristais únicos e lindos, eles parecem imóveis até você se aproximar, você nota que parece que o cristal está se movimentando de uma forma bruta, como se fosse algo vivo.
@@ -225,7 +223,7 @@ No ambiente a 8 Civis Iniciados, caso os players ganhem 3 pontos de Visibilidade
 Vocês escutam grunhidos vindo de algum lugar dentro desta sala mas, não sabem a onde.
 
 **Percepção DT 20**
-Você se concentra entra os barulhos de roncos e das respirações e os seus sentidos se amplificam, você escuta estes grunhidos novamente e então o som percorre seu corpo vindo do solo.
+Você se concentra em encontrar os barulhos de roncos e das respirações e os seus sentidos se amplificam, você escuta estes grunhidos novamente e então o som percorre seu corpo vindo do solo.
 
 **Investigação DT 20** 
 Você nota arranhados no chão como se alguém arrastasse os armários. 
@@ -242,6 +240,7 @@ Vocês decidem empurrar o armário e necessário ter 3 sucessos para conseguir e
 Você percebe cabos de energia que levam para de baixo do alçapão como se algo lá em baixo estivesse ligado. Seguindo os cabos você vê um quadro de energia escrito "Virar a chave a cada 1 hora."
 ###### Quadro Mistérioso
 Você encontra um quadro de energia com o mesmo símbolo presente no Alçapão que diz "Virar a chave a cada 1 hora." Quando você abre o quadro a um pequeno timer que resta aproximadamente 5 minutos para ser desligado. Você nota que a outro cabo que sobe para o andar superior.
+
 >Nota sobre o Quadro:
 >O que ele é? 
 Ele é um quadro de energia responsável por manter os sigilos de Eloquência de proteção para impedir uma [[Horda de Sangue]] de sair do porão antes do dia 6. Porém a um protocolo de segurança, caso a chave na seja reativada em uma hora o Diretor da Rádio receberá um alerta para ativa-la de seu escritório, entao ele deverá ir ao depósito ver o motivo da chave não ter sido ativada.
@@ -461,7 +460,7 @@ DEFESA 13
 
 Fortitude 2d20+5 | Reflexos 1d20+5 | Vontade 1d20+5
 
-PV 15 | Machucado 8
+PV 15 | Machucado 8 (2)
 
 AGI 1 FOR 2 INT 2 PRE 1 VIG 2
 
@@ -477,7 +476,7 @@ PADRÃO ❖ AGREDIR
 | Faca | CaC |
 Teste 2d20+5 (**_crítico 19_** )| Dano 1d4+3 corte
 ___
-##### ASSECLA ×5
+##### ASSECLA ×3
 PESSOA • MÉDIA • VD 40
 
 SENTIDOS Percepção 1d20+5 | Iniciativa 1d20+5
@@ -486,7 +485,7 @@ DEFESA 18
 
 Fortitude 2d20+5 | Reflexos 1d20+5 | Vontade 1d20+5
 
-PV 30 | Machucado 15
+PV 30 | Machucado 15  (30 | 2) (30 | 3)
 
 AGI 1 FOR 2 INT 2 PRE 1 VIG 2
 
@@ -522,7 +521,7 @@ DEFESA 23
 
 | Fortitude 2d20+10 | Reflexos 1d20+5 | Vontade 2d20+10
 
-PV 90 | Machucado 45
+PV 90 | Machucado 45 (42)
 
 AGI 1 FOR 3 INT 2 PRE 2 VIG 2
 

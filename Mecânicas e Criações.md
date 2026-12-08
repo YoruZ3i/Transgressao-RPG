@@ -5,6 +5,8 @@
 * [[Elementos]]
 * [[Sinos de Tenebris]]
 * [[Relíquias]]
+* [[Hexatombe]]
+* [[Exegese]]
 ###### Mecânicas da Realidade
 - [[Hacking]]
 ###### Mecânicas sobre Rituais
@@ -12,6 +14,8 @@
 - [[Rituais]]
 - [[Criação de Rituais]]
 
+###### Criação de NPCs
+- [[História de NPCs]]
 ##### Itens
 A seguir estão itens criados e adaptados
 ###### Itens Mundanos

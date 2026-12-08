@@ -1,719 +1,992 @@
 
-#### Capítulo I — Antes do Silêncio
-Damião Salles nasceu em 15 de junho de 1965, em Paranapiacaba, São Paulo, sendo o segundo filho de uma família de trabalhadores ferroviários. Seu pai, Sebastião Salles, trabalhava na manutenção das ferrovias, enquanto sua mãe, Teresa Salles, complementava a renda familiar trabalhando como costureira. Sua irmã mais velha, Helena, havia nascido em 1961, e seu irmão mais novo, Vicente, nasceria em 1970.
+Nome: Damião Salles
+Nascimento: 19/09/1968
+Naturalidade: São João del-Rei, Minas Gerais
+Afinidade: Conhecimento
+NEX: 75%
+Título: A Perseguidora
+Condição: Acorrentado
+Sino: Conhecimento
+Posição: Familiar
 
-A família não possuía grandes riquezas, mas vivia confortavelmente dentro de suas possibilidades. Sebastião era um homem rigoroso, embora raramente levantasse a voz. Teresa, por outro lado, possuía uma personalidade acolhedora e era conhecida por ajudar os moradores da região.
+---
 
-Durante sua infância, Damião demonstrava ser uma criança observadora, competitiva e bastante curiosa. Gostava de acompanhar o pai até as oficinas ferroviárias, observar os trabalhadores e escutar as histórias daqueles que atravessavam a serra durante a madrugada.
+#### CAPÍTULO I — As Raízes de Damião
+(1968 ~ 1983) | (0 ~ 15 anos)
 
-Ao contrário de Helena, que sonhava em abandonar Paranapiacaba e estudar na capital, Damião não possuía grandes ambições. Gostava das trilhas, das construções antigas e das tardes em que brincava com outras crianças perto da ferrovia.
+Damião Salles nasceu em 19 de setembro de 1968, na cidade de São João del-Rei, em Minas Gerais. Era o segundo filho de Antônio Salles, um marceneiro de trinta e dois anos, e Cecília Salles, uma professora primária de vinte e oito anos. Sua irmã mais velha, Beatriz, tinha quatro anos quando ele nasceu. Cinco anos depois, a família recebeu seu último integrante, Henrique.
 
-A chegada de Vicente modificou parte de sua rotina. Damião tornou-se extremamente próximo do irmão mais novo, levando-o para brincar, ensinando-o a subir em árvores e contando histórias inventadas sempre que a neblina cobria a cidade.
+Antônio era um homem trabalhador que acreditava que a independência era uma das maiores virtudes que poderia ensinar aos filhos. Cecília, por outro lado, acreditava que a educação permitiria que eles compreendessem um mundo muito maior do que aquele que conheciam.
 
-Foi também durante esses anos que conheceu Augusto Barreto, filho de um dos colegas de trabalho de seu pai. Os dois desenvolveram uma amizade marcada por competições, pequenas brigas e explorações de lugares que seus pais expressamente proibiam que visitassem.
+Damião cresceu entre essas duas perspectivas.
 
-Damião cresceu acreditando que conhecia cada canto daquela cidade. Até descobrir que algumas coisas permaneciam escondidas mesmo daqueles que haviam passado a vida inteira ali.
+Durante a infância, dividia seu tempo entre a escola, as brincadeiras com outras crianças da vizinhança e as tardes na oficina de seu pai. Gostava de observar Antônio transformar pedaços de madeira em objetos que possuíam alguma utilidade. Frequentemente fazia perguntas sobre os materiais, as ferramentas e os motivos pelos quais determinados procedimentos precisavam ser realizados de maneiras específicas.
 
-Aquilo que a Neblina Esconde
+Não era uma criança particularmente inquieta, mas dificilmente aceitava uma explicação sem compreender sua razão.
 
-Em 22 de julho de 1976, durante as férias escolares, Damião e Augusto decidiram explorar uma antiga instalação de manutenção ferroviária que havia sido desativada alguns anos antes.
+O Preço da Verdade
 
-Os moradores evitavam aquele lugar. Alguns afirmavam que sua estrutura estava comprometida, enquanto outros contavam histórias sobre trabalhadores que haviam escutado vozes vindas de seu interior. Augusto acreditava que os funcionários escondiam ferramentas e objetos valiosos no prédio. Damião, embora não estivesse convencido, aceitou acompanhá-lo. Naquela tarde, Vicente insistiu em ir junto.
+(1975 | 7 anos)
 
-Os três chegaram à instalação pouco antes de a neblina começar a cobrir os trilhos. Encontraram ferramentas enferrujadas, armários vazios, documentos deteriorados e uma antiga sala de descanso. Enquanto explorava o interior, Damião percebeu que algumas paredes estavam cobertas por inscrições. Não pareciam palavras, mas símbolos cuidadosamente desenhados sobre o concreto.
+Em 23 de outubro de 1975, um acontecimento aparentemente insignificante marcou a maneira como Damião passaria a compreender as decisões das pessoas.
 
-Augusto encontrou uma pequena caixa metálica escondida atrás de um armário. Antes que conseguisse abri-la, os três escutaram o som de passos vindo do andar inferior.
+Eduardo Martins, um de seus amigos mais próximos, foi acusado de roubar uma quantia em dinheiro que seria utilizada para adquirir materiais escolares. Por ser filho de uma lavadeira e possuir condições financeiras inferiores às de outros alunos, tornou-se rapidamente o principal suspeito.
 
-— Augusto? É você?
+Damião, entretanto, havia presenciado Ricardo Almeida retirando o dinheiro.
 
-Augusto reconheceu imediatamente a voz de seu pai e caminhou em direção à escadaria. Entretanto, Damião havia visto o pai de Augusto embarcar em um trem naquela mesma manhã. Ele não deveria retornar antes do dia seguinte.
+Quando confrontou Ricardo, descobriu que o garoto havia perdido uma quantia entregue por seu pai para comprar materiais escolares. Temendo ser castigado, decidiu substituir o dinheiro perdido utilizando aquele que pertencia à professora.
 
-Damião segurou Augusto pelo braço antes que ele alcançasse o próximo degrau.
+Damião poderia simplesmente denunciá-lo. Possuía informações suficientes para inocentar Eduardo e responsabilizar Ricardo.
 
-— Seu pai pegou o trem hoje de manhã. Eu vi ele indo embora. Ele não pode estar aqui.
+Entretanto, decidiu compreender suas motivações antes de agir.
 
-Augusto tentou se desvencilhar, insistindo que reconhecia a voz. Damião, entretanto, colocou-se entre os dois meninos e a escadaria, explicando rapidamente que havia algo errado naquele lugar.
+Procurou a direção da escola e afirmou que Eduardo não era responsável pelo desaparecimento do dinheiro. Posteriormente, ofereceu-se para acompanhar Ricardo enquanto ele devolvia aquilo que havia roubado e confessava o ocorrido.
 
-A voz voltou a chamá-los.
+Na manhã seguinte, Ricardo cumpriu sua promessa.
 
-— Damião? Traga seu irmão aqui.
+Eduardo foi inocentado, Ricardo assumiu a responsabilidade por suas ações e a professora comprometeu-se a conversar com sua família sobre os materiais escolares.
 
-Dessa vez, era a voz de Teresa.
+Damião compreendeu que conhecer as motivações de alguém não significava justificar suas ações.
 
-Vicente começou a chorar. Damião sabia que sua mãe estava em casa trabalhando e que não teria motivo algum para estar naquela instalação abandonada.
+Uma verdade poderia ser utilizada para punir alguém, mas também poderia permitir que uma situação fosse resolvida sem provocar consequências desnecessárias.
 
-— Não é a mãe, Vicente. Não escuta.
+O Peso da Responsabilidade
 
-Damião pegou a caixa metálica que Augusto havia encontrado e procurou outra saída. Ao atravessarem uma antiga sala de manutenção, encontraram uma janela parcialmente bloqueada por tábuas. Augusto ajudou a afastá-las enquanto Damião levantava Vicente para que pudesse passar.
+(1979 | 10 anos)
 
-Antes que Augusto conseguisse atravessar, alguma coisa surgiu no corredor. Possuía uma silhueta semelhante à de um homem, mas seus movimentos eram estranhos, como se estivesse aprendendo a utilizar o próprio corpo. Sua voz alternava entre diferentes pessoas, repetindo frases que os meninos haviam pronunciado durante a exploração.
+Em março de 1979, Antônio sofreu um acidente durante o trabalho, comprometendo temporariamente os movimentos de sua mão direita.
 
-Augusto ficou paralisado.
+A oficina representava uma parte importante da renda familiar. Com Antônio impossibilitado de trabalhar, Cecília passou a assumir horários adicionais na escola, enquanto Beatriz procurava maneiras de contribuir financeiramente.
 
-Damião puxou o amigo pela camisa, fazendo-o atravessar a janela de maneira desajeitada. Augusto caiu do outro lado e machucou o tornozelo. Damião passou logo depois, cortando o antebraço em uma das extremidades metálicas da janela.
+Apesar das insistências do pai de que aquela responsabilidade não pertencia a uma criança, Damião começou a auxiliá-lo na oficina.
 
-Os três retornaram para casa, com Augusto apoiado no ombro de Damião. Nenhum deles olhou para trás.
+Aprendeu a organizar ferramentas, preparar materiais, realizar pequenos reparos e concluir encomendas simples sob a supervisão de Antônio. Também passou a oferecer pequenos serviços aos comerciantes da região, realizando entregas e auxiliando na manutenção de objetos.
 
-Ao chegarem à residência dos Salles, Teresa percebeu imediatamente os ferimentos das crianças. Damião tentou explicar o que havia acontecido, mas sua história foi interpretada como uma tentativa de justificar a entrada em uma propriedade abandonada.
+Parte do dinheiro que recebia era entregue à mãe. O restante era guardado para adquirir suas próprias ferramentas.
 
-Sebastião ficou particularmente irritado ao descobrir que Damião havia levado Vicente consigo.
+Quando Antônio finalmente retornou ao trabalho, em outubro daquele ano, Damião decidiu continuar auxiliando na oficina.
 
-— Você tem onze anos, Damião. Seu irmão tem seis. Ele confia em você. Não faça ele pagar pelas suas decisões.
+Já não fazia aquilo exclusivamente por necessidade.
 
-Damião tentou argumentar que havia protegido Vicente e Augusto, mas seu pai não estava interessado em ouvir justificativas. Como consequência, ficou proibido de sair desacompanhado durante o restante das férias.
+Durante aqueles meses, havia descoberto a satisfação de possuir conhecimentos que poderiam ser utilizados para resolver problemas concretos.
 
-Augusto, temendo receber uma punição semelhante, afirmou aos adultos que não havia visto nada dentro da instalação. Damião ficou incomodado com a atitude do amigo, embora compreendesse seu medo.
+Aquilo que Não Deveria Existir
 
-Naquela noite, depois que todos adormeceram, Damião retirou a caixa metálica debaixo de sua cama. Dentro dela havia três objetos: uma fotografia antiga de trabalhadores ferroviários, um pequeno caderno com anotações manuscritas e uma peça circular de metal coberta pelos mesmos símbolos encontrados nas paredes da instalação.
+(1983 | 15 anos)
 
-Na última página do caderno, havia uma frase escrita com uma caligrafia diferente das demais.
+Em novembro de 1983, Antônio recebeu uma encomenda de Padre Sebastião Valença, um sacerdote responsável por acompanhar a restauração da antiga Capela de São Bartolomeu.
 
-“Se escutar a voz de alguém que conhece, não responda. Aquilo precisa aprender quem você é antes de conseguir imitá-lo.”
+A capela permanecia abandonada havia aproximadamente doze anos. O sacerdote desejava recuperar alguns bancos e uma antiga porta de madeira.
 
-Damião fechou o caderno. Pela primeira vez, possuía algo que indicava que aquilo que havia presenciado não era fruto de sua imaginação.
+No dia 17 de novembro, Damião e Eduardo foram até a propriedade para examinar os móveis.
 
-O Homem da Fotografia
+Apesar das condições precárias do edifício, o interior apresentava características estranhas. O altar estava limpo, algumas velas permaneciam acesas e determinados objetos pareciam ter sido organizados recentemente.
 
-Nos anos seguintes, Damião manteve a caixa escondida em seu quarto. Embora não compreendesse grande parte das anotações, dedicava algumas tardes à leitura do caderno, tentando relacionar seu conteúdo às histórias que escutava dos trabalhadores ferroviários.
+Enquanto examinava os bancos, Damião encontrou nomes e datas gravados na madeira.
 
-Augusto evitava conversar sobre aquele dia. Os dois continuaram amigos, mas sempre que Damião mencionava a instalação, Augusto mudava de assunto. Vicente, por outro lado, passou a procurar o irmão sempre que escutava algum barulho estranho durante a noite.
+Reconheceu alguns daqueles nomes em notícias sobre pessoas que haviam morrido na região.
 
-Em 18 de novembro de 1978, enquanto acompanhava seu pai até uma oficina, Damião reconheceu um dos homens presentes na fotografia encontrada dentro da caixa. Era Oswaldo Ribeiro, um antigo funcionário ferroviário de 57 anos que trabalhava organizando ferramentas e materiais da oficina.
+Entre as inscrições, encontrou duas particularmente inquietantes.
 
-Damião esperou seu pai se afastar e mostrou a fotografia ao homem.
+«Damião Salles — 17/11/1983.
 
-A reação de Oswaldo foi imediata. Ele retirou a fotografia das mãos do garoto e perguntou onde a havia encontrado. Damião explicou parte do acontecimento, mencionando as vozes e as inscrições nas paredes.
+Eduardo Martins — 18/11/1983.»
 
-— Você encontrou mais alguma coisa lá?
+Antes que pudesse compreender o significado daquelas informações, escutou o som de um sino vindo da torre da capela.
 
-— Um caderno e uma coisa de metal.
+Entretanto, não existia mais um sino naquela torre.
 
-Oswaldo segurou seu ombro.
+Eduardo encontrou um pequeno livro sobre o altar. Quando Damião se aproximou, novas palavras começaram a surgir diante de seus olhos.
 
-— Escuta, garoto. Você precisa me entregar tudo aquilo. Não conte para seu pai, não conte para seus amigos. Algumas coisas não deveriam ter saído daquele lugar.
+«O conhecimento de uma sentença não concede o direito de alterá-la.»
 
-Damião perguntou se ele sabia o que havia dentro da instalação, mas Oswaldo não respondeu. Antes de retornar ao trabalho, entregou ao garoto um pedaço de papel com seu endereço e pediu que aparecesse sozinho naquela noite, levando todos os objetos.
+Eduardo não conseguia enxergar a inscrição.
 
-Damião guardou o endereço, mas não pretendia visitar o homem sem antes descobrir algumas coisas sobre ele. Durante o restante da tarde, permaneceu próximo dos trabalhadores da oficina, aproveitando os momentos em que seu pai estava ocupado para fazer perguntas.
+Preocupado com a segurança do amigo, Damião convenceu-o a retornar para casa. Levou consigo o livro e, posteriormente, retornou à capela para investigar uma porta localizada atrás do altar.
 
-Descobriu que Oswaldo trabalhava na ferrovia desde 1943 e que, durante muitos anos, havia sido responsável pela manutenção de instalações afastadas da vila. Entretanto, em 1962, um acidente provocou o afastamento de vários funcionários. Oswaldo foi um dos poucos que retornaram ao trabalho.
+Ao atravessá-la, encontrou um ambiente preenchido por inscrições douradas e documentos suspensos por fios. Alguns descreviam acontecimentos passados, enquanto outros registravam situações que ainda não haviam ocorrido.
 
-Quando Damião perguntou sobre os demais trabalhadores, recebeu respostas diferentes. Alguns afirmavam que haviam sido transferidos, enquanto outros diziam que haviam morrido. Um funcionário chamado Geraldo chegou a mencionar que seu próprio irmão havia desaparecido naquela ocasião.
+Entre aqueles registros, encontrou a descrição de seu próprio destino.
 
-— O Oswaldo sabe mais sobre aquilo do que costuma contar.
+«O filho do marceneiro encontrará aquilo que não procurava. Carregará consigo o registro dos acontecimentos e tentará interferir naquilo que desconhece.»
 
-Damião decidiu que não compareceria ao encontro naquela noite.
+O registro de Eduardo era ainda mais específico.
 
-Na manhã seguinte, encontrou Oswaldo próximo de sua residência. O homem demonstrou irritação ao perceber que o garoto havia ignorado suas instruções.
+«Às dezesseis horas, o filho da lavadeira perderá sua vida sob as águas do Rio das Mortes.»
 
-— Eu mandei você vir ontem.
+Damião tentou destruir a inscrição. As palavras reapareciam sempre que eram apagadas, e o papel resistia às tentativas de rasgá-lo.
 
-— E eu quero saber o que aconteceu naquele lugar antes de entregar qualquer coisa.
+Ao tentar modificar a data, sentiu uma intensa dor de cabeça. Durante um breve instante, acreditou compreender todas as informações presentes naquele ambiente.
 
-Oswaldo tentou encerrar a conversa, mas Damião mencionou o acidente de 1962 e o desaparecimento dos trabalhadores.
+A sensação desapareceu tão rapidamente quanto havia surgido.
 
-— Andou fazendo perguntas demais, garoto.
+Damião procurou Padre Sebastião e exigiu explicações.
 
-Damião retirou o caderno de dentro de sua mochila. Antes de sair de casa, havia escondido a caixa e o disco metálico entre algumas roupas antigas, no fundo de seu armário.
+O sacerdote revelou que, antes do abandono da capela, os registros religiosos haviam começado a apresentar informações sobre mortes que ainda não haviam acontecido. Inicialmente acreditou tratar-se de uma manifestação divina, mas abandonou o lugar após compreender que não conseguia destruir o livro responsável pelo fenômeno.
 
-Ao reconhecer o caderno, Oswaldo abandonou parte de sua postura agressiva e convidou Damião para entrar. Pela primeira vez, o garoto percebeu que o homem possuía uma extensa cicatriz que começava em seu pescoço e desaparecia por baixo da camisa.
+Damião perguntou se alguém havia tentado impedir os acontecimentos registrados.
 
-Oswaldo preparou café, sentou-se à mesa e começou a contar sua história.
+Sebastião respondeu que nunca havia feito isso.
 
-Segundo o ferroviário, em 1962, alguns trabalhadores haviam encontrado uma criatura nas proximidades de um túnel desativado. Inicialmente, acreditavam que se tratava de algum animal ferido, mas a criatura demonstrava uma capacidade incomum de reproduzir sons e vozes humanas.
+No dia seguinte, Damião contou a Eduardo parte do que havia descoberto e convenceu-o a permanecer na oficina de Antônio durante a tarde.
 
-Com o passar das semanas, funcionários começaram a desaparecer.
+Às dezesseis horas, nada aconteceu.
 
-Um grupo de pessoas de fora da cidade chegou para investigar os acontecimentos. Eles conheciam aquelas manifestações e possuíam métodos para combatê-las. Oswaldo auxiliou o grupo, indicando os locais onde os desaparecimentos haviam ocorrido.
+Quando consultou novamente o livro, encontrou uma nova inscrição.
 
-A criatura foi aprisionada dentro da instalação de manutenção através de inscrições paranormais. O caderno pertencia a um dos investigadores, um homem chamado Anselmo Duarte, que desapareceu durante a operação.
+«O acontecimento previsto não ocorreu. A informação anterior tornou-se incorreta.»
 
-— E a coisa de metal? — perguntou Damião.
+Eduardo estava vivo.
 
-Oswaldo levantou os olhos.
+Damião havia interferido nas Correntes da Realidade sem sequer compreender sua existência.
 
-— Era parte do que mantinha aquela coisa presa.
+O objeto, posteriormente denominado Livro de Registros, era uma manifestação de Medo capaz de permitir que um Acorrentado conhecesse seu próprio destino.
 
-Damião sentiu o estômago apertar. Durante dois anos, havia mantido em seu quarto um objeto que poderia estar relacionado à contenção da criatura.
+Damião guardou o livro.
 
-— Você trouxe?
+Durante os anos seguintes, aquela descoberta permaneceria como uma das poucas perguntas para as quais não conseguia encontrar uma resposta.
 
-— Não.
+---
 
-Oswaldo bateu a mão sobre a mesa.
+#### Capítulo II — Os Limites da Compreensão
 
-— Então vá buscar!
+(1984 ~ 1990) | (15 ~ 21 anos)
 
-Damião recuou. O homem percebeu que havia assustado o garoto e tentou recuperar a calma.
+Os Caminhos do Conhecimento
 
-— Escute. Eu não sei o que aconteceu depois que vocês entraram naquele prédio. Mas, se aquilo ainda estiver lá, precisamos ter certeza de que não pode sair.
+(1986 ~ 1989 | 17 ~ 21 anos)
 
-Damião perguntou por que ninguém havia retornado para verificar a instalação.
+Após os acontecimentos na Capela de São Bartolomeu, Damião começou a investigar relatos semelhantes. Frequentava bibliotecas, consultava jornais antigos e procurava informações sobre acontecimentos que não possuíam explicações convencionais.
 
-— Porque eu tive medo.
+Padre Sebastião percebeu que o garoto não abandonaria suas investigações e, em janeiro de 1986, apresentou-o a Augusto Ferraz, um professor de História que investigava manifestações inexplicáveis havia aproximadamente quinze anos.
 
-Damião concordou em permitir que Oswaldo examinasse o caderno, mas não revelou onde havia escondido o disco. O ferroviário aceitou a condição, embora contrariado.
+Augusto ensinou Damião a reconhecer a diferença entre uma evidência e uma suposição. Apresentou-lhe os primeiros conceitos relacionados ao Outro Lado, à Membrana e aos elementos paranormais.
 
-Durante as semanas seguintes, os dois passaram a se encontrar ocasionalmente. Oswaldo ensinou Damião a interpretar algumas anotações de Anselmo, explicando que existiam acontecimentos que não poderiam ser compreendidos pelas leis naturais.
+Os dois passaram a colaborar em diferentes investigações.
 
-Foi através dessas conversas que Damião escutou pela primeira vez a palavra Paranormal.
+Damião estudava documentos, entrevistava testemunhas, examinava símbolos e procurava compreender as circunstâncias responsáveis pelo surgimento de manifestações paranormais.
 
-Entretanto, em um dos encontros, Oswaldo informou que precisaria ficar com o caderno por alguns dias. Damião concordou, acreditando que o homem pretendia aprofundar suas pesquisas.
+Apesar da confiança que desenvolveu em Augusto, nunca revelou a existência do Livro de Registros.
 
-Quando retornou para buscá-lo, encontrou várias páginas arrancadas.
+Também compreendeu que seus conhecimentos não seriam suficientes para protegê-lo de todas as ameaças que poderia encontrar.
 
-Oswaldo afirmou que algumas informações eram perigosas demais para uma criança. Damião não acreditou completamente naquela justificativa, mas também não possuía meios para recuperar as páginas desaparecidas.
+Começou a praticar judô e boxe, desenvolvendo sua capacidade de defesa pessoal, enquanto continuava trabalhando profissionalmente como marceneiro.
 
-Havia aprendido uma importante lição: alguém poderia ajudá-lo e, ao mesmo tempo, esconder coisas dele.
+Em setembro de 1989, alugou uma pequena residência próxima à oficina de Antônio. Transformou um dos cômodos em um escritório, onde armazenava mapas, fotografias, documentos e registros de suas investigações.
 
-Uma Voz Familiar
+O Livro de Registros permanecia escondido dentro de uma caixa construída por ele próprio.
 
-Nos dois anos seguintes, Damião continuou estudando as anotações de Anselmo Duarte e conversando com Oswaldo. O ferroviário ensinou-lhe alguns princípios básicos de investigação, como registrar acontecimentos, identificar contradições em relatos e reconhecer possíveis manifestações paranormais.
+O Peso de uma Escolha
 
-Sebastião também passou a ensinar o filho a trabalhar com ferramentas e realizar pequenos serviços de manutenção. Damião começou a receber algum dinheiro ajudando trabalhadores da região durante seus períodos livres.
+(1990 | 21 anos)
 
-Sua irmã Helena havia se mudado para São Paulo para estudar, enquanto Vicente, agora com dez anos, continuava acompanhando o irmão sempre que possível.
+Em junho de 1990, Damião e Augusto começaram a investigar uma comunidade rural onde sete crianças apresentavam sintomas inexplicáveis.
 
-A vida parecia seguir normalmente.
+As vítimas sofriam com períodos prolongados de sono, perda de memória e sinais de envelhecimento incompatíveis com suas idades.
 
-Até que, na noite de 9 de agosto de 1980, Augusto apareceu na residência dos Salles completamente desesperado.
+Todas haviam recebido atendimento de Vicente Amaral, um médico de quarenta e oito anos que administrava uma pequena clínica beneficente.
 
-Seu pai, Antônio Barreto, havia desaparecido durante um serviço de manutenção próximo aos trilhos. Os trabalhadores estavam organizando buscas, mas a neblina dificultava o trabalho.
+Durante a investigação, Damião descobriu manifestações de Morte no porão da propriedade.
 
-Augusto procurou Damião porque havia encontrado algo que não conseguia explicar.
+Vicente utilizava um procedimento paranormal para transferir parte do potencial vital das crianças para sua filha Clara, uma menina de oito anos que sofria de uma doença degenerativa terminal.
 
-— Eu escutei meu pai perto daquele prédio.
+O procedimento retardava o avanço da doença, mas comprometia progressivamente a vida das outras crianças.
 
-— Você entrou lá?
+Damião compreendia o desespero do médico. Entretanto, não aceitava que sete pessoas fossem sacrificadas para prolongar a existência de uma única criança.
 
-— Não. Mas ele estava me chamando. Eu juro.
+Durante os dias seguintes, estudou os documentos de Vicente, aprendeu fundamentos de Medicina e aprofundou seus conhecimentos sobre as manifestações de Morte.
 
-Quatro anos haviam se passado desde a primeira manifestação, mas Augusto ainda se lembrava do que havia acontecido.
+Em 19 de junho, aprendeu o ritual Transferência Vital.
 
-Damião procurou Oswaldo naquela mesma noite. Ao ouvir o relato, o ferroviário ficou visivelmente perturbado e revelou algo que havia escondido durante os últimos dois anos.
+Tentou encontrar uma maneira de utilizar a energia paranormal acumulada no local para substituir a vitalidade retirada das crianças. Nenhuma das alternativas apresentou resultados suficientes.
 
-A criatura não estava simplesmente aprisionada naquela instalação. As inscrições limitavam sua capacidade de se afastar do local, e o disco metálico funcionava como parte dessa contenção.
+Descobriu também que Vicente havia adquirido os registros de um comerciante clandestino chamado Salvador Mendonça, em Belo Horizonte.
 
-Oswaldo acreditava que o desaparecimento de Antônio poderia indicar que a criatura estava conseguindo ultrapassar seus antigos limites.
+Entre os documentos havia uma anotação.
 
-— Precisamos devolver aquela peça.
+«A Morte não concede tempo. Ela apenas o retira de onde ainda existe.»
 
-Damião perguntou se isso salvaria o pai de Augusto.
+Em 27 de junho, o estado de Clara piorou consideravelmente.
 
-— Não sei. Mas deixar aquilo como está não vai ajudar ninguém.
+Sem encontrar uma solução, Damião retornou à sua residência e recuperou o Livro de Registros.
 
-Oswaldo retirou de um armário uma espingarda antiga, uma lanterna e algumas folhas cobertas por símbolos.
+Consultou o destino da menina.
 
-Ao retornar para casa para recuperar o disco, Damião encontrou Vicente sentado na varanda.
+Clara morreria no dia seguinte. Vicente realizaria uma última transferência, comprometendo ainda mais a existência das outras crianças.
 
-— Damião, você chamou por mim?
+Damião pretendia impedir aquele acontecimento.
 
-— Não. Por quê?
+Entretanto, dessa vez, sua interferência não passaria despercebida.
 
-— Eu escutei você perto da janela do meu quarto.
+O Preço do Equilíbrio
 
-Damião permaneceu imóvel. A instalação ficava consideravelmente distante da residência dos Salles. Se Vicente realmente havia escutado aquela voz, a situação poderia ser muito pior do que Oswaldo imaginava.
+(1990 | 21 anos)
 
-Damião entrou em seu quarto, afastou as roupas do armário e recuperou a caixa metálica que havia escondido durante os últimos quatro anos. Retirou o disco de seu interior e retornou à residência de Oswaldo.
+Na noite de 28 de junho, três figuras mascaradas manifestaram-se no interior da clínica.
 
-— Eu vou entregar isso para você, mas preciso tirar minha família daqui primeiro.
+Apresentaram-se como integrantes da [[Seita das Máscaras]].
 
-Oswaldo examinou o objeto. Algumas das inscrições estavam desgastadas, mas permaneciam reconhecíveis.
+Damião descobriu que o Livro de Registros permitia que um Acorrentado tivesse acesso a informações que não deveria conhecer. A alteração das Correntes representava uma transgressão grave, ainda que sua primeira interferência não tivesse provocado consequências diretas ao Equilíbrio.
 
-— Temos até o amanhecer. Não demore.
+As Máscaras haviam identificado sua segunda utilização.
 
-Damião entregou o disco e pediu que Oswaldo aguardasse seu retorno.
+O objeto seria destruído.
 
-Ao chegar em casa, reuniu seus pais e Vicente na sala. Contou tudo o que havia acontecido desde 1976, incluindo a criatura, a caixa metálica e seus encontros com Oswaldo.
+Entretanto, reconheceram em Damião alguém que poderia auxiliá-las na preservação do Equilíbrio e ofereceram-lhe um acordo.
 
-Sebastião ficou indignado ao descobrir que o filho havia escondido tantas coisas durante quatro anos. Teresa, embora inicialmente desconfiada, mudou de comportamento quando Vicente confirmou ter escutado a voz do irmão naquela noite.
+Damião aceitaria integrar a Seita, abandonando sua existência anterior e ingressando na consciência coletiva de seus membros.
 
-Damião insistiu para que deixassem a cidade temporariamente e fossem para a residência de Helena, na capital.
+Em troca, estabeleceu três condições.
 
-Sebastião recusou. Não abandonaria sua casa e seu trabalho por causa de uma história contada por duas crianças. Entretanto, diante do desaparecimento de Antônio Barreto e da preocupação de Teresa, concordou em levar a esposa e Vicente até a residência de um parente em uma região mais movimentada.
+«Que as sete crianças recuperassem aquilo que lhes havia sido retirado.
 
-Damião acompanhou os três até o local.
+Que Clara Amaral fosse curada.
 
-Antes de partir, Vicente perguntou:
+Que sua família recebesse proteção contra ameaças provenientes do Outro Lado.»
 
-— Você não vai ficar com a gente?
+As condições foram aceitas.
 
-— Eu preciso ajudar uma pessoa. Depois eu volto.
+O Livro de Registros foi destruído, o procedimento de Vicente foi interrompido e as oito crianças foram salvas.
 
-— Promete?
+Antes de partir, Damião retornou à sua residência e escreveu uma carta para sua família.
 
-Damião estendeu o dedo mindinho.
+Agradeceu aos pais pelos ensinamentos, aos irmãos pelos momentos que compartilharam e explicou que precisava assumir uma responsabilidade que não conseguiria abandonar.
 
-— Prometo.
+Não revelou a natureza do acordo.
 
-Sebastião havia ordenado que Damião permanecesse com a família. Entretanto, assim que seu pai se distraiu conversando com os parentes, o garoto deixou a residência escondido.
+Na madrugada de 29 de junho de 1990, Damião foi conduzido ao Mundo das Sombras.
 
-Quando chegou à casa de Oswaldo, encontrou a porta aberta. Augusto estava lá.
+Ali, recebeu uma das máscaras disponíveis da Seita.
 
-O garoto havia descoberto que Oswaldo pretendia retornar à instalação e exigia acompanhá-lo. Não aceitaria permanecer em casa enquanto seu pai continuasse desaparecido.
+Ao colocá-la, sua consciência tornou-se parte de algo muito maior do que sua própria existência.
 
-Oswaldo tentou convencê-lo a desistir, mas Augusto ameaçou procurar Antônio sozinho. Sem outra alternativa que considerasse segura, permitiu que os dois adolescentes o acompanhassem.
+A partir daquele momento, seria conhecido como a Perseguidora.
 
-Os três seguiram pela ferrovia, carregando lanternas, ferramentas, cordas e os documentos que Oswaldo havia preservado desde 1962.
+---
 
-Ao chegarem à instalação, perceberam que algumas das inscrições haviam sido destruídas. A porta principal estava aberta e havia marcas recentes no chão.
+#### Capítulo III — Além da Individualidade
 
-Damião reconheceu imediatamente o corredor pelo qual havia fugido quatro anos antes. Dessa vez, entretanto, não havia vozes.
+(1990 ~ 2000) | (21 ~ 31 anos)
 
-Oswaldo conduziu os garotos até o andar inferior, onde encontraram uma antiga estrutura circular presa à parede. No centro dela havia uma abertura com o formato exato do disco metálico.
+Mil Vozes em Silêncio
 
-Enquanto Oswaldo examinava as inscrições, Augusto encontrou o capacete de seu pai próximo a uma passagem que conduzia às antigas galerias de manutenção.
+(1990 | 21 ~ 22 anos)
 
-Então escutaram um pedido de socorro.
+A experiência de ingressar na consciência coletiva transformou completamente a maneira como Damião compreendia o Conhecimento.
 
-— Augusto! Me ajuda!
+As Máscaras compartilhavam sentidos, percepções, lembranças e informações. Podiam comunicar-se livremente em um espaço mental cujo tempo não acompanhava necessariamente aquele experimentado pela Realidade.
 
-Augusto correu antes que qualquer um conseguisse impedi-lo.
+Uma discussão que se prolongava durante horas poderia ocorrer em apenas um segundo.
 
-Damião tentou segui-lo, mas Oswaldo segurou seu braço.
+Damião passou seus primeiros meses estudando os princípios que sustentavam a Seita.
 
-— Preciso de você aqui! Se não fecharmos isso, nenhum de nós vai sair!
+Compreendeu que sua função não consistia em proteger indiscriminadamente a humanidade, eliminar ocultistas ou impedir toda manifestação paranormal.
 
-Durante alguns segundos, Damião ficou dividido entre auxiliar Oswaldo e correr atrás do amigo. Ele havia retornado à instalação para impedir que aquela criatura ameaçasse outras pessoas. Abandonar a contenção naquele momento poderia colocar toda a cidade em perigo.
+A Seita preservava o Equilíbrio entre a Realidade e o Outro Lado.
 
-Damião permaneceu.
+O sofrimento humano, por si só, não justificava sua intervenção.
 
-Oswaldo encaixou o disco na estrutura enquanto Damião o auxiliava na restauração das inscrições, seguindo as orientações do ferroviário.
+Aprendeu sobre as Correntes da Realidade, os acontecimentos que haviam provocado a morte do antigo Magistrado e o desaparecimento da [[Máscara do Desespero]].
 
-Foi nesse momento que a criatura apareceu.
+Conheceu os registros da [[Corte Amarela]], da primeira Exegese e da Máscara do Herege, cujo paradeiro permanecia desconhecido.
 
-Ela emergiu da passagem por onde Augusto havia desaparecido. Sua aparência alternava entre características de diferentes trabalhadores, como se tentasse construir um rosto utilizando fragmentos daqueles que havia conhecido.
+Também aprendeu a utilizar as capacidades concedidas pela Perseguidora.
 
-Oswaldo disparou contra a manifestação, fazendo-a recuar temporariamente.
+Podia atravessar grandes distâncias utilizando as sombras, transportar objetos previamente marcados, compartilhar suas percepções com as demais Máscaras e manifestar capacidades físicas superiores às de um ser humano comum.
 
-Damião continuou auxiliando na contenção. Do interior das galerias, Augusto gritava por ajuda.
+Durante aquele período, Damião compreendeu que possuir informações não significava necessariamente possuir compreensão.
 
-A criatura começou a reproduzir sua voz.
+A consciência coletiva permitia que adquirisse conhecimentos instantaneamente, mas ainda precisava aprender a interpretar suas implicações.
 
-— Damião! Não me deixa aqui!
+Aqueles que Não Podemos Salvar
 
-O garoto não conseguia distinguir qual dos pedidos de socorro era verdadeiro.
+(1994 ~ 1995 | 25 ~ 26 anos)
 
-Oswaldo terminou as últimas inscrições e ordenou que Damião se afastasse. O disco começou a vibrar, enquanto os símbolos adquiriam uma tonalidade dourada.
+Em agosto de 1994, Damião acompanhou as atividades de uma organização conhecida como Congregação da Segunda Vida, liderada por Gustavo Brandão.
 
-A criatura foi violentamente arrastada em direção à passagem. Parte da estrutura subterrânea, já comprometida pelo abandono, desabou. Oswaldo empurrou Damião para longe dos escombros, mas teve sua perna atingida por uma viga.
+O ocultista utilizava manifestações de Conhecimento para reproduzir fragmentos das lembranças de pessoas falecidas.
 
-Quando tudo terminou, os gritos haviam cessado.
+Familiares procuravam a congregação acreditando que poderiam estabelecer contato com aqueles que haviam perdido.
 
-Damião tentou alcançar a passagem, removendo desesperadamente algumas pedras, mas Oswaldo o impediu.
+Entre os frequentadores estava Mariana Duarte, uma mulher que havia perdido o marido e começava a negligenciar sua própria filha devido à dependência das manifestações.
 
-— Você não consegue tirar aquilo sozinho!
+Damião considerava aquela situação cruel.
 
-— O Augusto tá lá!
+Entretanto, após consultar a consciência coletiva, compreendeu que as atividades de Gustavo ainda não representavam uma ameaça direta ao Equilíbrio.
 
-— Eu sei!
+Não poderia intervir.
 
-Os dois permaneceram naquele lugar até perceberem que a estrutura continuava cedendo. Damião precisou ajudar Oswaldo a abandonar a instalação antes que ambos também ficassem presos.
+Decidiu investigar o ocultista.
 
-Augusto não retornou com eles.
+Descobriu que Gustavo havia perdido sua esposa em 1987 e adquirido um espelho paranormal capaz de reproduzir fragmentos de lembranças. Inicialmente acreditava estar estabelecendo contato com os mortos, mas posteriormente passou a utilizar o fenômeno para explorar financeiramente outras pessoas.
 
-Nos dias seguintes, trabalhadores ferroviários e autoridades locais organizaram buscas pelas galerias. O corpo de Antônio Barreto foi encontrado em uma das passagens subterrâneas. As circunstâncias de sua morte foram atribuídas a um acidente nas instalações abandonadas.
+Damião acompanhou a congregação durante meses.
 
-Augusto, entretanto, nunca foi encontrado.
+Em fevereiro de 1995, um antigo frequentador apresentou evidências das contradições existentes nas manifestações. Diversas famílias abandonaram a organização, incluindo Mariana, que retornou à residência dos pais e começou a reconstruir sua relação com a filha.
 
-Oswaldo foi hospitalizado devido aos ferimentos na perna. Durante sua recuperação, explicou a Damião que as inscrições haviam sido restabelecidas e que, até onde conseguia determinar, a criatura estava novamente contida.
+Gustavo encerrou as atividades da congregação.
 
-Damião não encontrou conforto naquela informação.
+Damião registrou a localização do objeto paranormal e compartilhou as informações com as demais Máscaras.
 
-— Se eu tivesse ido atrás dele...
+Aquela investigação ensinou-lhe que nem toda situação exigia sua participação.
 
-— Talvez vocês dois estivessem mortos — respondeu Oswaldo.
+As pessoas ainda possuíam a capacidade de resolver seus próprios problemas.
 
-— Mas você não sabe disso.
+As Correntes do Herege
 
-Oswaldo não respondeu.
+(1999 | 30 anos)
 
-A família de Augusto deixou Paranapiacaba alguns meses depois. Antes de partir, sua mãe procurou Damião e perguntou se ele sabia o que havia acontecido com seu filho.
+Durante uma investigação sobre a circulação de artefatos paranormais na Europa, Damião encontrou correspondências de 1958 pertencentes a Heinrich Bauer, um antigo comerciante de antiguidades.
 
-Damião tentou explicar.
+Os documentos mencionavam um comprador interessado em adquirir uma máscara de origem desconhecida.
 
-Ela escutou tudo em silêncio, mas não conseguiu aceitar sua história.
+A possibilidade de que o objeto fosse a Máscara do Herege chamou sua atenção.
 
-— Você voltou duas vezes daquele lugar, Damião. Por que meu filho não voltou nenhuma?
+Entretanto, não existiam fotografias, descrições precisas ou registros capazes de confirmar a identidade do artefato.
 
-Aquela pergunta permaneceria com ele durante muitos anos.
+Heinrich havia morrido em 1964. Sua filha, Elisabeth Bauer, poderia possuir documentos adicionais, enquanto um antigo colecionador chamado Viktor Weiss permanecia desaparecido desde 1978.
 
-A Promessa
+Damião analisou as informações e compartilhou-as com a consciência coletiva.
 
-Após o desaparecimento de Augusto, Damião tornou-se consideravelmente mais reservado. Abandonou parte das brincadeiras de sua adolescência e passou a dedicar seu tempo aos estudos e ao trabalho.
+Decidiu não prosseguir com a investigação.
 
-Sebastião proibiu qualquer contato entre o filho e Oswaldo. Considerava o ferroviário responsável por envolver dois adolescentes em uma situação que havia terminado em tragédia.
+Caso alguém vestisse a verdadeira Máscara do Herege, a Seita seria capaz de perceber sua manifestação.
 
-Teresa tentou aproximar o marido do filho, mas Damião raramente falava sobre o ocorrido.
+Não existiam razões suficientes para mobilizar seus integrantes com base em uma possibilidade tão imprecisa.
 
-Em dezembro de 1980, Oswaldo, impossibilitado de retornar às suas antigas funções devido aos ferimentos, entregou discretamente a Damião um envelope contendo as páginas que havia arrancado do caderno em 1978.
+Damião arquivou os documentos e permaneceu atento à eventual aparição de um novo portador.
 
-Junto delas havia uma pequena carta.
+---
 
-Damião,
+#### Capítulo IV — O Peso das Correntes
 
-Quando conheci você, achei que esconder essas coisas seria suficiente para protegê-lo. Cometi o mesmo erro que aqueles homens cometeram comigo em 1962.
+(2000 ~ 2009) | (31 ~ 41 anos)
 
-Não confunda desconhecimento com segurança.
+A Promessa de 1990
 
-Você precisa aprender mais do que eu aprendi, mas espero que nunca precise pagar o mesmo preço.
+(2003 | 34 anos)
 
-— Oswaldo Ribeiro.
+Em maio de 2003, Henrique Salles encontrou uma pequena caixa metálica escondida atrás de uma parede durante um serviço de manutenção em uma propriedade industrial desativada.
 
-Entre as páginas recuperadas havia registros sobre criaturas, manifestações, inscrições e relatos de pessoas que utilizavam o próprio Paranormal para combatê-lo.
+Acreditando tratar-se de uma antiguidade, levou o objeto para sua residência.
 
-Damião não sabia exatamente o que faria com aquelas informações.
+Nos dias seguintes, sua família começou a presenciar acontecimentos inexplicáveis. Objetos mudavam de lugar, fotografias apresentavam figuras desconhecidas e Henrique passou a despertar em diferentes cômodos sem recordar como havia chegado até eles.
 
-Na última noite de dezembro, enquanto observava os fogos de artifício ao lado de Vicente, o irmão perguntou se Augusto voltaria algum dia.
+Através da consciência coletiva, Damião tomou conhecimento da situação.
 
-Damião demorou a responder.
+Pela primeira vez desde seu ingresso, a Seita precisava cumprir a promessa estabelecida em 1990.
 
-— Eu não sei.
+Damião entrou na residência de Henrique através das sombras e identificou a caixa como um objeto amaldiçoado de Conhecimento.
 
-Vicente encostou a cabeça em seu ombro.
+Marcou o artefato e retirou-o da propriedade.
 
-— Você não vai desaparecer também, né?
+Posteriormente, investigou sua origem.
 
-Damião olhou para o irmão.
+Descobriu que a instalação industrial havia sido utilizada por ocultistas interessados em preservar lembranças humanas após a morte. Os experimentos haviam produzido uma manifestação paranormal que acumulava memórias e identidades de diferentes indivíduos.
 
-— Não vou deixar acontecer nada com você.
+A criatura, denominada Arquivo dos Esquecidos, procurava incorporar novas informações para preencher a ausência de uma identidade própria.
 
-Naquela noite, Damião compreendeu que proteger alguém não era simplesmente afastá-lo do perigo. Algumas ameaças precisavam ser compreendidas, enfrentadas e, quando necessário, eliminadas.
+Damião convocou as outras três Máscaras.
 
-Entretanto, ainda não compreendia até onde estaria disposto a ir para cumprir aquela promessa.
-***
-#### Capítulo II — O Peso das Escolhas
-1981–1990
+Enquanto duas isolavam os recipientes utilizados nos experimentos, Damião e a quarta Máscara confrontaram a manifestação.
 
-Os acontecimentos de 1980 deixaram marcas profundas na vida de Damião Salles. O desaparecimento de Augusto Barreto, a morte de Antônio e os ferimentos sofridos por Oswaldo fizeram com que ele abandonasse parte da inocência que ainda carregava durante a adolescência. Aquilo que inicialmente despertava sua curiosidade havia se transformado em uma necessidade de compreender o desconhecido, principalmente porque sabia que sua ignorância poderia colocar outras pessoas em perigo.
+Os objetos responsáveis por sustentá-la foram destruídos.
 
-Durante os primeiros anos da década de 1980, Damião dedicou parte de seu tempo à organização das anotações deixadas por Anselmo Duarte no Caderno do Ferroviário. Copiava inscrições, registrava acontecimentos incomuns e procurava compreender os métodos utilizados para conter manifestações paranormais. Apesar da proibição de seu pai, continuava visitando Oswaldo secretamente. O antigo ferroviário, que desde o acidente precisava utilizar uma bengala para caminhar, tornou-se uma de suas principais referências na investigação do Paranormal.
+Henrique e sua família não sofreram novas consequências.
 
-Em 1982, Damião começou a trabalhar regularmente como auxiliar de manutenção, contribuindo com as despesas da família e utilizando parte de seu dinheiro para adquirir livros, ferramentas e materiais de investigação. Sua relação com Sebastião melhorou gradualmente, embora os dois evitassem conversar sobre o desaparecimento de Augusto. Teresa continuava preocupada com os interesses do filho, enquanto Vicente crescia admirando o irmão mais velho, desconhecendo grande parte dos perigos que ele havia enfrentado.
+Damião não revelou sua participação.
 
-Em 1983, Helena ofereceu a Damião a possibilidade de morar com ela em São Paulo, onde poderia encontrar melhores oportunidades de trabalho e continuar seus estudos. Entretanto, antes que tomasse uma decisão definitiva, um acontecimento inesperado trouxe novamente o passado para sua vida.
+A promessa havia sido cumprida.
 
-No dia 12 de maio de 1983, Oswaldo recebeu uma carta sem identificação de remetente. Reconheceu imediatamente a caligrafia de Anselmo Duarte, o investigador que havia desaparecido durante os acontecimentos de 1962. Na carta, Anselmo afirmava ter descoberto que alguns dos objetos deixados para trás durante aquela investigação ainda estavam sendo utilizados e solicitava um encontro na antiga hospedaria da família Amaral, em Ribeirão Pires, no dia 14 de maio.
+Aqueles que Desafiam as Correntes
 
-Oswaldo acreditava que, se alguém possuísse informações capazes de esclarecer o desaparecimento de Augusto, essa pessoa seria Anselmo. Damião decidiu acompanhá-lo.
+(2006 | 38 anos)
 
-A hospedaria estava desativada desde 1979, após a morte de seu proprietário. Ao chegarem ao local, encontraram Marta Amaral, uma enfermeira de vinte e nove anos que estava organizando os pertences da família para a eventual venda da propriedade. Marta explicou que um homem identificado como Anselmo havia alugado um dos quartos, pagando antecipadamente e solicitando privacidade. Entretanto, não saía de seus aposentos havia três dias.
+Em outubro de 2006, a Seita investigou um ocultista chamado Elias Montenegro.
 
-Os três entraram na hospedaria durante a tarde. O imóvel estava sem eletricidade, com móveis cobertos por tecidos e diversos cômodos trancados. No segundo andar, encontraram uma porta cercada por inscrições que Oswaldo reconheceu como símbolos destinados a impedir que alguma coisa deixasse o ambiente.
+Elias havia sido declarado morto em três ocasiões diferentes, mas sempre reaparecia alguns dias depois.
 
-Do outro lado da porta, uma voz masculina reconheceu Oswaldo e pediu que não abrissem o quarto imediatamente. Era Anselmo. O investigador explicou que havia passado os últimos anos estudando manifestações de Conhecimento e que a criatura aprisionada na instalação ferroviária não era a única manifestação relacionada aos acontecimentos de 1962.
+A investigação revelou que o homem havia desenvolvido um procedimento denominado Sucessão do Destino, utilizando manifestações de Morte e Conhecimento para transferir as consequências de sua própria morte para outras pessoas.
 
-Quando Damião perguntou sobre Augusto Barreto, Anselmo afirmou ter encontrado recentemente aquele sobrenome durante suas investigações. Antes que pudesse explicar, um ruído interrompeu a conversa. Marta gritou ao perceber uma figura escura atravessando o corredor, desaparecendo entre os móveis cobertos.
+Onze indivíduos haviam sido reunidos para aprender o procedimento.
 
-Anselmo começou a bater contra a porta, ordenando que recuperassem uma maleta deixada no quarto ao lado e abandonassem a hospedaria. Oswaldo, entretanto, recusava-se a deixá-lo para trás novamente.
+A disseminação daquele conhecimento representava uma ameaça concreta ao Equilíbrio.
 
-Damião decidiu priorizar o resgate de Anselmo, recuperar os documentos, proteger Oswaldo e Marta e preparar-se para enfrentar aquilo que os ameaçava. Diferentemente do que acontecera na instalação ferroviária durante sua infância, não pretendia abandonar ninguém sem antes tentar encontrar uma solução.
+Damião mobilizou os demais integrantes da Seita e investigou a origem das manifestações.
 
-A manifestação que ocupava a hospedaria era um Vulto, uma criatura de Conhecimento capaz de utilizar a escuridão e o medo para ameaçar aqueles que se aproximavam. O confronto exigiu que Damião utilizasse os recursos disponíveis, sua experiência com inscrições paranormais e os conhecimentos adquiridos durante os anos anteriores.
+Descobriu que Elias sofria de uma doença cardíaca e havia dedicado anos ao estudo do Paranormal para impedir sua própria morte.
 
-Ao final da intervenção, o Vulto foi eliminado, Anselmo foi resgatado e os documentos foram recuperados. Oswaldo e Marta sobreviveram ao acontecimento, e Damião finalmente teve a oportunidade de conversar com o homem cujas anotações haviam orientado seus estudos durante tantos anos.
+Antes que o procedimento fosse transmitido integralmente, as Máscaras interromperam suas atividades.
 
-O reencontro não esclareceu completamente os acontecimentos de 1962, tampouco revelou o paradeiro de Augusto. Entretanto, permitiu que Damião ampliasse consideravelmente sua compreensão do Paranormal. Anselmo reconheceu o potencial do jovem e passou a orientá-lo de maneira mais direta, tornando-se seu mentor ritualístico.
+Damião ofereceu um acordo.
 
-No dia 4 de junho de 1983, Damião aprendeu seu primeiro ritual, Terceiro Olho, uma manifestação de Conhecimento que lhe permitia perceber auras paranormais. Pela primeira vez, deixou de ser apenas alguém que investigava os efeitos do Outro Lado e passou a utilizar conscientemente uma pequena parcela de seu poder.
+Elias abandonaria definitivamente o procedimento, entregaria os objetos e documentos relacionados à Sucessão do Destino e jamais transmitiria aquele conhecimento.
 
-Posteriormente, aceitou a proposta de Helena e mudou-se para São Paulo, onde encontrou melhores oportunidades profissionais e passou a dividir as despesas do apartamento com a irmã. Continuava visitando a família em Paranapiacaba e mantendo contato com Oswaldo e Anselmo. Durante os anos seguintes, conciliou sua vida profissional com investigações independentes, desenvolvendo conhecimentos sobre manifestações, inscrições, contenções e procedimentos ritualísticos.
+Em troca, poderia continuar vivendo normalmente, sem ser executado pela Seita em decorrência daquela transgressão.
 
-Em agosto de 1986, aos vinte e um anos, Damião envolveu-se em uma investigação que modificaria profundamente sua maneira de compreender a responsabilidade daqueles que utilizavam o Paranormal.
+Caso violasse o acordo, tanto ele quanto aqueles que recebessem o conhecimento seriam eliminados.
 
-A investigação envolvia Elisa Monteiro e seu filho, Daniel, um garoto cuja condição de saúde havia levado a mãe a procurar soluções que ultrapassavam os limites da medicina convencional. Em seu desespero, Elisa encontrou Ezequiel Brandão, um ocultista que afirmava possuir conhecimentos capazes de prolongar a vida do garoto através de procedimentos relacionados ao elemento de Morte.
+«Nós não viemos determinar quando você morrerá. Viemos impedir que determine quem morrerá em seu lugar.»
 
-O tratamento, entretanto, não produzia vitalidade. Apenas a transferia.
+Elias aceitou.
 
-Damião descobriu que a recuperação de Daniel dependia de uma estrutura paranormal capaz de consumir e armazenar energia potencial, utilizando a vitalidade de outras pessoas para sustentar seu organismo. Entre os envolvidos estava Roberto Monteiro, cuja existência havia sido comprometida pelo funcionamento do procedimento.
+Os registros foram destruídos e os onze indivíduos foram liberados.
 
-Ao invés de destruir imediatamente a estrutura, Damião decidiu interrogar Ezequiel, conversar com Elisa e Daniel, procurar uma solução alternativa e investigar o funcionamento da transferência. Queria compreender todas as circunstâncias antes de tomar uma decisão que poderia determinar a morte de alguém.
+O Preço da Verdade
 
-Durante o interrogatório, descobriu que o procedimento já havia provocado vítimas fatais e que Daniel se tornara dependente da energia recebida. Também percebeu que Ezequiel possuía interesses que ultrapassavam a recuperação do garoto. O ocultista utilizava a estrutura para estudar o armazenamento de energia potencial e pretendia empregar seus conhecimentos para prolongar a própria existência.
+(2009 | 40 ~ 41 anos)
 
-Elisa acreditava estar fazendo aquilo que era necessário para salvar o filho. Daniel, por outro lado, desconhecia a verdadeira origem de sua recuperação. O garoto não havia escolhido participar daquele procedimento e não compreendia que outras pessoas estavam sofrendo para que ele continuasse vivo.
+Durante o ano de 2009, [[Arnaldo Fritz]] passou a procurar informações relacionadas à Seita das Máscaras.
 
-Damião encontrou-se diante de um conflito para o qual seus conhecimentos não ofereciam uma solução satisfatória. Destruir a estrutura significava interromper o sofrimento das vítimas, mas também poderia provocar a morte imediata de Daniel. Permitir que continuasse funcionando significava aceitar que outras existências fossem consumidas em benefício de uma única pessoa.
+Seu objetivo era descobrir uma maneira de destruir [[Enkil]] definitivamente.
 
-Tentou encontrar uma terceira possibilidade.
+Damião investigou sua trajetória, sua participação nos Aniquiladores, seus conhecimentos sobre as Relíquias da Calamidade e os artefatos que havia desenvolvido ao longo de suas pesquisas.
 
-No dia 23 de agosto de 1986, Damião interveio diretamente na estrutura, utilizando seus conhecimentos para interromper e redirecionar o fluxo paranormal. Conseguiu desvincular Daniel sem provocar sua morte imediata e impedir que novas vítimas fossem consumidas pelo procedimento. Duas pessoas submetidas à transferência foram localizadas com vida, mas Roberto não pôde ser salvo.
+Arnaldo representava uma situação incomum.
 
-Durante a intervenção, uma pequena parcela da vitalidade de Damião foi consumida pela manifestação de Morte. Mesmo após meses de recuperação, algumas mechas de seu cabelo permaneceram grisalhas. Seu organismo havia sofrido um desgaste entrópico permanente, embora sua idade cronológica permanecesse inalterada.
+Possuía conhecimentos suficientes para ameaçar o Equilíbrio, mas também demonstrava capacidades que poderiam auxiliar em sua preservação.
 
-Ezequiel aproveitou a situação para fugir, levando consigo parte dos documentos relacionados ao procedimento. Damião recuperou informações suficientes para compreender parcialmente o funcionamento da estrutura, além de uma lista incompleta de suas vítimas, mas não conseguiu determinar a extensão de suas atividades.
+Após discutir a situação com a consciência coletiva, a Seita decidiu estabelecer contato.
 
-Daniel sobreviveu à interrupção da transferência, porém sua doença permaneceu. Sem uma maneira de curá-lo ou substituir a vitalidade que recebia, Damião não conseguiu impedir sua morte posterior.
+Ofereceram-lhe a possibilidade de ingressar na organização em troca de respostas.
 
-Elisa passou a carregar sentimentos contraditórios em relação ao investigador. Reconhecia que ele havia impedido a continuidade de um procedimento terrível, mas também o associava à perda de seu filho.
+Arnaldo perguntou como poderia destruir Enkil.
 
-Damião guardou uma fotografia de Daniel entre seus pertences.
+As Máscaras revelaram que apenas as manifestações dos elementos seriam capazes de modificar as regras necessárias para destruí-lo.
 
-Aquele acontecimento fez com que compreendesse que boas intenções não tornavam todas as escolhas justificáveis. Elisa havia permitido que outras pessoas sofressem porque não conseguia aceitar a morte do filho. Ezequiel havia utilizado o desespero daquela família para desenvolver seus próprios conhecimentos. O próprio Damião, ao procurar uma solução capaz de salvar todos os envolvidos, precisou confrontar a possibilidade de que sua hesitação também tivesse contribuído para algumas das consequências.
+Quando Arnaldo perguntou como poderia conseguir o auxílio das Relíquias, recebeu uma resposta inesperada.
 
-Começou a desenvolver um princípio que o acompanharia durante os anos seguintes: não poderia permitir que o desespero de uma pessoa determinasse o destino de todas as outras.
+«Não precisa mais. Uma delas já escolheu você como seu portador.»
 
-Entre 1987 e 1990, Damião aprofundou seus estudos sob a orientação de Anselmo. Aprendeu os rituais Amaldiçoar Arma, Perturbação e Compreensão Paranormal, desenvolvendo maior autonomia para investigar e enfrentar manifestações. Sua experiência com o Paranormal cresceu, assim como sua capacidade de avaliar situações nas quais a intervenção poderia provocar consequências tão graves quanto a própria ameaça.
+O relógio de bolso de Arnaldo começou a emitir uma intensa luminosidade violeta.
 
-Em 1988, Helena se casou e deixou o apartamento que dividia com o irmão. Damião passou a morar sozinho, trabalhando como técnico de manutenção industrial e acumulando economias suficientes para sustentar uma vida independente.
+Damião presenciou pessoalmente a manifestação da Relíquia de Energia.
 
-Vicente, agora adulto, demonstrava cada vez mais interesse pelas atividades do irmão. Sabia que Damião investigava acontecimentos incomuns, mas desconhecia a verdadeira extensão de seu envolvimento com o Outro Lado. Damião evitava compartilhar conhecimentos ritualísticos com ele, pois não desejava que Vicente seguisse o mesmo caminho.
+Arnaldo não ingressou na Seita.
 
-Apesar dos avanços alcançados durante aqueles anos, dois acontecimentos permaneciam sem resolução: o desaparecimento de Augusto Barreto e o paradeiro de Ezequiel Brandão.
+Tornou-se o [[Anfitrião]].
 
-Em novembro de 1990, ambos retornariam à sua vida.
+---
 
-No dia 12 de novembro, Damião recebeu uma ligação de Teresa. A mãe, com a voz trêmula, informou que Augusto havia retornado a Paranapiacaba.
+EXTENSÃO — O Espectador do Caos
 
-Dez anos haviam se passado desde seu desaparecimento.
+(21/11/2009 | 41 anos)
 
-Damião abandonou o trabalho naquela tarde e viajou imediatamente para a residência dos pais. Ao chegar, encontrou Vicente conversando na varanda com um homem que aparentava possuir aproximadamente sua idade. Seus cabelos estavam compridos, uma cicatriz atravessava parte de seu pescoço e sua aparência havia mudado consideravelmente, mas Damião reconheceu seus gestos e expressões.
+A manifestação da Relíquia transformou a personalidade de Arnaldo.
 
-Era Augusto.
+O Anfitrião preservava seus conhecimentos, lembranças e desejos, mas sua existência havia se tornado uma amálgama entre aquilo que Arnaldo havia sido e a própria natureza da Energia.
 
-Durante alguns minutos, Damião esqueceu tudo aquilo que havia aprendido sobre manifestações capazes de reproduzir características humanas. Abraçou o amigo e permitiu-se acreditar que, depois de tantos anos, finalmente havia recebido uma resposta que não terminava em tragédia.
+Entre os desejos que permaneceram estava a destruição de Enkil.
 
-Augusto afirmou não recordar claramente o que acontecera na instalação ferroviária. Disse ter sido encontrado por pessoas que o mantiveram sob seus cuidados durante anos. Quando Damião perguntou quem eram essas pessoas, Augusto mencionou um homem chamado Ezequiel.
+Arnaldo sabia que uma das crianças do [[Orfanato Louvado Seja]] carregava as memórias de Kish e, consequentemente, Enkil.
 
-A felicidade do reencontro foi imediatamente substituída pela preocupação.
+A criança era [[Sofia Almeida]].
 
-Naquela mesma noite, Damião procurou Oswaldo. O antigo ferroviário questionou como poderia ter certeza de que aquele homem era realmente Augusto, lembrando-o das capacidades da criatura que haviam enfrentado durante a infância.
+Sua morte representava uma oportunidade de destruir aquilo que Arnaldo havia perseguido durante tantos anos.
 
-Oswaldo também revelou que Anselmo havia retornado à instalação ferroviária em setembro daquele ano, encontrando as inscrições de contenção destruídas e sinais de que materiais haviam sido retirados do interior da estrutura.
+Entretanto, o Anfitrião não pretendia simplesmente matá-la.
 
-Anselmo não havia compartilhado aquela descoberta com Damião.
+Pretendia realizar um espetáculo.
 
-Ao ser confrontado, explicou que pretendia verificar as informações antes de alimentar novas esperanças sobre Augusto. A discussão entre os dois foi intensa. Damião considerava injustificável que seu mentor tivesse escondido informações relacionadas ao desaparecimento do amigo, enquanto Anselmo acreditava que o envolvimento emocional de seu aprendiz comprometia sua capacidade de julgamento.
+Convidou a Seita das Máscaras para observar seu jogo.
 
-Damião decidiu investigar Augusto por conta própria.
+Damião procurou compreender as regras, os limites e as intenções do portador da Relíquia antes de aceitar o convite.
 
-Durante os dias seguintes, conversou com ele sobre acontecimentos da infância, fez perguntas sobre Antônio e utilizou discretamente Terceiro Olho. Augusto conhecia detalhes que Damião jamais havia registrado em seus cadernos, mas apresentava uma manifestação paranormal persistente envolvendo seu corpo.
+O Anfitrião explicou que todos os habitantes do orfanato seriam participantes, ainda que desconhecessem sua participação. Poderiam agir livremente, enquanto ele modificaria as circunstâncias do espetáculo.
 
-Aquilo não provava que fosse uma criatura. Também não provava que sua existência fosse completamente humana.
+Damião esclareceu que a Seita permaneceria como observadora enquanto o Equilíbrio não fosse diretamente comprometido.
 
-Na madrugada de 16 de novembro, Augusto sofreu uma crise. Vicente encontrou o homem caído no chão da cozinha, repetindo frases desconexas. Quando Damião chegou, percebeu inscrições douradas surgindo e desaparecendo sob sua pele.
+As demais Máscaras concordaram.
 
-Augusto começou a falar com a voz de Antônio Barreto. Depois, reproduziu a voz de Oswaldo e, por último, a do próprio Damião.
+O Último Espetáculo
 
-— Não vou deixar acontecer nada com você.
+Na noite de 21 de novembro, o Anfitrião chegou ao Orfanato Louvado Seja.
 
-Era a mesma promessa que Damião havia feito a Vicente dez anos antes.
+Padre Augusto havia preparado um ritual de detecção paranormal e, ao perceber a chegada de uma manifestação, deixou seu quarto para investigar.
 
-Anselmo foi chamado imediatamente e, após examinar Augusto, concluiu que existia uma conexão entre ele e a manifestação ferroviária. Sugeriu que fosse mantido isolado até que compreendessem a natureza daquele vínculo.
+Enquanto isso, [[Yuri Santoro]] e [[Pedro Pasqual]] encontraram [[Thalia Fernandes Nascimento]] iniciando um ritual e conseguiram interrompê-la.
 
-Damião concordou inicialmente. Entretanto, quando Augusto recuperou a consciência, implorou para não ser abandonado novamente.
+Yuri procurou o sacerdote, encontrando a porta de seu quarto aberta e o ambiente vazio.
 
-— Você me deixou naquele lugar uma vez. Não faz isso comigo de novo.
+Durante o retorno, presenciou à distância o Anfitrião matando Padre Augusto.
 
-Damião cedeu.
+Sua mente tentou protegê-lo do horror provocado pela aparência da Relíquia. Yuri não conseguiu reconhecer a verdadeira natureza da figura que havia observado.
 
-Decidiu levar Augusto até uma propriedade desocupada da família, onde acreditava que poderia mantê-lo afastado da população enquanto investigava sua condição. Não comunicou sua decisão a Anselmo e, quando Vicente insistiu em acompanhá-lo, permitiu que o irmão permanecesse ao seu lado.
+O Anfitrião percebeu que Thalia havia marcado previamente o orfanato com inscrições relacionadas ao ritual [[Combustão]].
 
-Na manhã seguinte, encontrou a porta da propriedade aberta.
+Decidiu utilizá-las.
 
-Augusto e Vicente haviam desaparecido.
+As chamas violetas e rosadas espalharam-se pelo edifício.
 
-Sobre a mesa havia um bilhete escrito com a caligrafia de Augusto, no qual afirmava ter recuperado suas lembranças e encontrado alguém capaz de devolver aquilo que havia perdido. Dizia não querer continuar vivendo daquela maneira e pedia desculpas a Damião.
+O espetáculo havia começado.
 
-Damião compreendeu imediatamente para onde haviam ido.
+Damião acompanhou os acontecimentos, compartilhando suas percepções com as demais Máscaras.
 
-Ao chegar à antiga instalação ferroviária, encontrou Anselmo próximo à entrada. O investigador havia seguido os rastros deixados por Augusto, e os dois desceram juntos até o interior da estrutura.
+Yuri acionou o alarme, enquanto ele e Pedro tentavam retirar as crianças do edifício.
 
-As inscrições restauradas em 1980 estavam destruídas. Novos símbolos cobriam as paredes, misturando padrões de Conhecimento e Morte. Na galeria principal, encontraram Ezequiel Brandão, cujo corpo aparentava estar ainda mais envelhecido do que quatro anos antes.
+Em determinado momento, Nathalia confrontou Sofia, responsabilizando-a pelas tragédias ocorridas no orfanato.
 
-Augusto estava ajoelhado diante de uma estrutura circular, enquanto Vicente permanecia inconsciente próximo a ele.
+Empurrou-a de um andar superior.
 
-Ezequiel revelou que havia encontrado Augusto em 1980, pouco depois do colapso da instalação. O garoto estava gravemente ferido e contaminado pela criatura que permanecia aprisionada naquele lugar. Durante anos, utilizara procedimentos paranormais para mantê-lo vivo e estudar sua conexão com a manifestação.
+O Anfitrião observou a queda.
 
-Agora, pretendia utilizar aquela conexão para estabilizar o próprio organismo.
+A morte de Sofia parecia inevitável.
 
-Augusto acreditava que Ezequiel poderia separá-lo da criatura e devolver-lhe uma existência normal. Entretanto, o procedimento também envolvia Vicente, cuja vitalidade seria utilizada durante a intervenção.
+Entretanto, Pedro conseguiu alcançá-la e impediu que ela morresse.
 
-Damião percebeu que estava novamente diante de uma situação semelhante àquela que havia enfrentado em 1986. Alguém pretendia preservar a própria existência utilizando a vida de outra pessoa.
+Durante alguns instantes, o Anfitrião permaneceu imóvel.
 
-Dessa vez, porém, a vítima era seu irmão.
+Depois começou a rir.
 
-Antes que pudesse avançar, todas as lanternas se apagaram. As sombras da galeria se alongaram de maneira impossível, sussurros preencheram o ambiente e as inscrições de Ezequiel perderam parte de seu brilho.
+Seu espetáculo havia produzido um resultado que não havia previsto.
 
-Três figuras surgiram entre as estruturas da instalação. Vestiam roupas longas e escuras, com os rostos ocultos por máscaras marcadas por símbolos dourados.
+Pedro era um Marcado.
 
-Ezequiel reconheceu imediatamente aquelas figuras e tentou recuar, mas foi imobilizado por inscrições que se formaram ao redor de seu corpo.
+Damião explicou que a alteração das Correntes provocada por um Marcado não representava, necessariamente, uma perturbação direta do Equilíbrio.
 
-Anselmo segurou o braço de Damião e pediu que não interferisse.
+Também questionou se a morte originalmente prevista para Sofia não havia sido modificada pela própria manifestação da Relíquia.
 
-Eram as pessoas nas sombras.
+Talvez o Anfitrião tivesse alterado as Correntes ao tornar-se seu portador, apenas para Pedro modificá-las novamente.
 
-Uma das figuras aproximou-se de Augusto e afirmou que sua existência havia se tornado uma passagem para aquilo que deveria permanecer do Outro Lado. Augusto tentou argumentar que não havia escolhido aquela condição, mas recebeu como resposta que sua vontade não alterava as consequências de sua existência.
+O Anfitrião encontrou naquela possibilidade algo simultaneamente fascinante e frustrante.
 
-Damião colocou-se entre a figura mascarada e o amigo, insistindo que deveria existir outra maneira de resolver a situação.
+Seu jogo havia fracassado.
 
-A Máscara questionou se ele possuía certeza disso.
+Mas a imprevisibilidade daquele acontecimento também representava precisamente aquilo que a Energia procurava.
 
-Damião não conseguiu responder.
+Damião continuou observando os sobreviventes.
 
-Lembrou-se de Daniel, Roberto e de todas as vezes em que acreditou ser capaz de encontrar uma solução que não exigisse sacrifícios. A figura mascarada apontou que sua própria interferência havia permitido que aquela manifestação alcançasse Vicente. Seu desejo de preservar aquele que havia perdido colocara em perigo aquele que prometera proteger.
+Investigou as ações de Yuri, embora não conseguisse confirmar naquele momento sua condição de Marcado.
 
-Damião não conseguiu negar.
+Pedro, por outro lado, havia demonstrado sua capacidade de alterar um destino previsto.
 
-As três figuras permaneceram imóveis durante alguns instantes, como se participassem de uma discussão que ninguém mais conseguia escutar. Quando voltaram a falar, apresentaram uma decisão comum: a manifestação deveria ser interrompida, seu responsável deveria ser impedido de continuar e aqueles que pudessem ser preservados seriam preservados.
+O Anfitrião decidiu conceder-lhe um prêmio.
 
-Uma das figuras retirou de suas vestes uma quarta máscara, marcada pelo desgaste de seu antigo portador.
+Não por gratidão.
 
-Explicou que aquele que executava as decisões da Seita havia deixado de existir, mas sua função permanecia necessária. Sem um Magistrado, a organização não poderia criar novas máscaras, dependendo da sucessão dos objetos deixados por seu antigo líder.
+Por birra.
 
-Damião havia sido considerado um possível sucessor.
+Boca Maldita
 
-Sua experiência paranormal, capacidade de agir, conhecimentos e compreensão emergente do Equilíbrio faziam dele um candidato adequado. Entretanto, ainda permitia que seus vínculos pessoais determinassem aquilo que considerava aceitável.
+Antes do encerramento do espetáculo, o Anfitrião impôs um [[Anátema Paranormal]] sobre Pedro Pasqual.
 
-A Seita ofereceu-lhe a oportunidade de assumir a função de Executor, tornando-se responsável por cumprir as decisões coletivas contra indivíduos e manifestações que provocassem alterações extremas no Equilíbrio.
+BOCA MALDITA
 
-Em troca, comprometeu-se a preservar Vicente da manifestação que o ameaçava, interromper as interferências de Ezequiel e considerar todas as possibilidades de separar Augusto da criatura sem comprometer o Equilíbrio.
+Tudo aquilo de ruim que o indivíduo afetado disser se tornará verdade, inclusive quando a declaração for realizada pelo jogador, e não pelo personagem.
 
-A sobrevivência de Augusto não foi garantida.
+Caso o portador diga, antes de uma rolagem, que alguém não pode obter um resultado natural de 1, o resultado será automaticamente 1 natural.
 
-Damião perguntou se aquelas figuras realmente cumpririam suas promessas.
+O Anátema jamais poderá ser utilizado para produzir efeitos que beneficiem seu portador.
 
-— Nossas promessas não serão quebradas.
+Damião acompanhou a manifestação.
 
-Durante anos, havia tentado proteger as pessoas que considerava importantes. Entretanto, mesmo após adquirir conhecimento e experiência, continuava permitindo que seus sentimentos interferissem em suas decisões.
+Após consultar a consciência coletiva, compreendeu que a existência do Anátema não representava, por si só, uma perturbação direta do Equilíbrio.
 
-Ao tentar preservar Augusto, colocou Vicente em perigo. Ao ignorar Anselmo, permitiu que seu ressentimento determinasse suas ações. Percebeu que não era tão diferente das pessoas que havia julgado durante suas investigações.
+A Seita não interveio.
 
-Não exigiu condições adicionais, não solicitou proteção permanente para sua família e não tentou negociar a sobrevivência de Augusto. Também não pediu tempo para se despedir daqueles que amava.
+Sofia sobreviveu.
 
-No dia 17 de novembro de 1990, aos vinte e cinco anos, Damião Salles aceitou o acordo oferecido pela Seita das Máscaras.
+O Orfanato Louvado Seja foi destruído.
 
-A organização assumiu o seguinte compromisso:
+E o Anfitrião encerrou seu espetáculo sem alcançar o objetivo que havia herdado de Arnaldo Fritz.
 
-“Preservaremos a existência de Vicente Salles diante da manifestação que atualmente o ameaça. Interromperemos as interferências de Ezequiel Brandão e consideraremos todas as possibilidades de preservar Augusto Barreto sem comprometer o Equilíbrio.”
+---
 
-Em contrapartida, Damião entregou sua existência à organização:
+#### Capítulo V — O Silêncio das Máscaras
 
-“Entrego minha existência à Consciência Coletiva e meu corpo à execução de suas decisões. Submeto meus interesses individuais às necessidades do Equilíbrio e assumo a função daquele cuja máscara me foi confiada.”
+(2010 ~ 2020) | (41 ~ 52 anos)
 
-Anselmo tentou alertá-lo de que não compreendia completamente aquilo que estava entregando.
+A Lua de Sangue
 
-Damião respondeu que sabia o que quase havia perdido.
+(2010 | 41 anos)
 
-Observou Vicente pela última vez com seus próprios olhos e colocou a máscara sobre o rosto.
+Em 20 de fevereiro de 2010, Kish realizou um ataque contra a Seita das Máscaras.
 
-A primeira sensação foi a ausência de seu próprio corpo. Já não sentia o peso de suas roupas, a temperatura da instalação ou o contato de seus pés com o chão. Sua consciência permanecia desperta, mas pensamentos que não lhe pertenciam atravessavam sua mente. Lembranças de lugares que jamais havia visitado, discussões iniciadas antes de seu nascimento e diferentes interpretações sobre acontecimentos que acreditava compreender passaram a fazer parte de sua percepção.
+Sua motivação não estava relacionada exclusivamente à destruição de seus integrantes, mas à incompatibilidade entre aquilo que representavam.
 
-Não havia uma única voz responsável por determinar o que deveria ser feito. Existia um debate constante.
+A Seita preservava o Equilíbrio entre a Realidade e o Outro Lado.
 
-Damião ainda conseguia pensar como indivíduo dentro daquele espaço, podendo discordar, apresentar argumentos e defender suas interpretações. Entretanto, seu corpo havia se tornado uma casca vazia, um instrumento através do qual as decisões da Consciência Coletiva seriam executadas.
+Kish pretendia destruir o Outro Lado.
 
-Pela primeira vez, compreendeu a verdadeira natureza da Seita das Máscaras.
+Enquanto a Seita existisse, representaria um obstáculo aos seus objetivos.
 
-Na Realidade, Anselmo observou inscrições douradas percorrerem a pele de Damião antes de desaparecerem sob suas roupas. Sua postura mudou, e a expressão de seu rosto tornou-se inacessível.
+Kish havia preparado inscrições de Intenção, utilizando manifestações de Sangue e Conhecimento para interferir na conexão existente entre as Máscaras.
 
-— Damião?
+Aproveitou o fortalecimento do elemento de Sangue durante a Lua de Sangue para executar seu ataque.
 
-A figura voltou-se para ele.
+As inscrições trouxeram forçadamente as consciências dos integrantes da Seita para a Realidade, despertando sentimentos individuais que comprometeram momentaneamente sua conexão coletiva.
 
-— Aquele que você conheceu permanece entre nós.
+Durante aquele breve instante de confusão, Kish eliminou três integrantes.
 
-Anselmo não recebeu outra resposta.
+A Ceifeira.
 
-A primeira discussão da qual Damião participou dizia respeito ao julgamento de Ezequiel Brandão. A Consciência Coletiva examinou as consequências de suas atividades, os procedimentos realizados durante décadas e a possibilidade de que continuasse utilizando manifestações paranormais para prolongar sua existência.
+A Juíza.
 
-Damião apresentou suas lembranças sobre Daniel e Roberto, enquanto outras Máscaras compartilharam informações que ele desconhecia. Ezequiel havia realizado procedimentos semelhantes em diferentes regiões do país. A estrutura encontrada em 1986 não era a primeira, tampouco a única.
+A Mortalha.
 
-A possibilidade de aprisioná-lo foi considerada, mas a manutenção de seu organismo dependia de processos paranormais que consumiam a vitalidade de terceiros. Preservar sua existência significaria manter a origem de novas interferências.
+Damião também foi atingido.
 
-A decisão foi tomada coletivamente.
+A Máscara da Perseguidora sofreu danos severos, e sua consciência foi arrancada da mente coletiva.
 
-Ezequiel Brandão deveria ser executado.
+O vínculo que havia sustentado sua existência durante vinte anos foi rompido.
 
-O ocultista tentou argumentar que estava sendo condenado por tentar sobreviver.
+O acordo estabelecido em 1990 deixou de existir.
 
-O Executor aproximou-se.
+O Anátema que restringia suas intervenções também desapareceu.
 
-— Sua sobrevivência tornou-se dependente da destruição de outras existências.
+Damião sobreviveu.
 
-Inscrições douradas envolveram Ezequiel, interrompendo sua sustentação paranormal. Em poucos instantes, décadas de desgaste acumulado recaíram sobre seu organismo.
+Entretanto, todas as lembranças que havia adquirido desde seu ingresso na Seita foram bloqueadas.
 
-Quando a manifestação cessou, Ezequiel estava morto.
+O Homem que Esqueceu
 
-Damião havia realizado sua primeira execução como membro da Seita das Máscaras. Não por vingança ou por uma decisão exclusivamente sua, mas porque aquela havia sido a conclusão do coletivo.
+(2010 | 41 anos)
 
-O julgamento de Augusto foi consideravelmente mais difícil.
+Quando recuperou a consciência, Damião não compreendia onde estava.
 
-A Seita descobriu que Augusto continuava sendo humano. Suas lembranças, sentimentos e identidade eram verdadeiros, embora estivessem profundamente entrelaçados à manifestação que o contaminara. A criatura ferroviária utilizava sua existência como uma âncora na Realidade, enquanto os procedimentos realizados por Ezequiel haviam tornado seu organismo dependente daquela conexão.
+Sua última lembrança correspondia à noite em que havia aceitado o acordo com a Seita das Máscaras.
 
-A separação era possível, mas poderia provocar consequências semelhantes às sofridas por Daniel.
+Recordava-se de Vicente Amaral, das crianças e de sua decisão de abandonar a antiga vida.
 
-Dentro da Consciência Coletiva, Damião defendeu que todas as alternativas fossem consideradas. As demais Máscaras concordaram em examinar as possibilidades, cumprindo o compromisso assumido antes de seu ingresso.
+Entretanto, seu corpo não correspondia àquele de um jovem de vinte e um anos.
 
-Entretanto, não encontraram uma maneira segura de preservar Augusto.
+Suas mãos apresentavam marcas que não reconhecia. Seus movimentos eram diferentes, e possuía conhecimentos que não se recordava de ter adquirido.
 
-O risco de manter a manifestação ativa foi considerado inaceitável, e a separação foi determinada.
+A máscara danificada permanecia consigo.
 
-Quando recebeu a notícia, Augusto não tentou fugir. Perguntou se morreria e recebeu como resposta que aquela possibilidade existia.
+Damião retornou a São João del-Rei e procurou sua família.
 
-Olhou para o Executor.
+Vinte anos haviam se passado.
 
-— Você ainda está aí?
+Durante os meses seguintes, procurou compreender aquilo que havia acontecido durante sua ausência. Buscou Augusto Ferraz, investigou suas próprias capacidades e examinou a máscara responsável por parte de suas manifestações paranormais.
 
-Dentro da Consciência Coletiva, Damião respondeu.
+Descobriu que ainda conseguia utilizar os poderes da Perseguidora, embora suas propriedades estivessem drasticamente reduzidas.
 
-Seu corpo, entretanto, permaneceu em silêncio.
+Conseguia atravessar sombras, transportar objetos marcados e manifestar capacidades superiores às naturais.
 
-— Desculpa por ter levado seu irmão. Eu só queria voltar a ser normal.
+Entretanto, não encontrava nenhuma outra consciência conectada à sua.
 
-A separação foi realizada. A manifestação abandonou o corpo de Augusto e tentou assumir uma forma independente, reproduzindo as vozes e lembranças daqueles que haviam entrado em contato com ela durante todos aqueles anos.
+O silêncio era absoluto.
 
-As Máscaras intervieram conjuntamente e eliminaram a criatura.
+Também procurou Eduardo Martins, tentando reconstruir parte da vida que havia deixado para trás.
 
-Augusto permaneceu vivo durante alguns minutos, mas seu organismo não resistiu à interrupção da conexão. Morreu antes do amanhecer.
+Damião compreendeu que suas lembranças haviam desaparecido, mas seus conhecimentos e habilidades permaneciam.
 
-Quatorze anos depois de entrar pela primeira vez naquela instalação, Damião finalmente descobriu o destino de seu melhor amigo.
+Sabia como interpretar manifestações paranormais complexas, como analisar ameaças ao Equilíbrio e como utilizar capacidades que jamais se lembrava de ter aprendido.
 
-E não pôde sequer segurá-lo enquanto morria.
+Era como possuir as ferramentas de uma vida que pertencia a outra pessoa.
 
-Vicente despertou na manhã seguinte. Estava debilitado, mas não apresentava sinais de uma conexão permanente com a manifestação. Anselmo permaneceu ao seu lado durante a recuperação e, quando o jovem perguntou pelo irmão, explicou apenas que Damião havia feito um acordo que ele não conseguira impedir.
+O que Damião desconhecia era que suas lembranças não haviam sido destruídas.
 
-Vicente retornou para casa dois dias depois.
+Permaneciam bloqueadas pela própria máscara.
 
-Damião não o acompanhou.
+Somente a destruição completa da Perseguidora permitiria que recuperasse aqueles vinte anos.
 
-A Seita havia cumprido integralmente o compromisso assumido. Vicente foi preservado, Ezequiel foi impedido de continuar suas atividades e todas as possibilidades de preservar Augusto foram consideradas. A morte do amigo não representava uma quebra do acordo, pois sua sobrevivência jamais havia sido prometida.
+Os Resquícios da Perseguidora
 
-A integração à Consciência Coletiva também provocou profundas alterações na relação de Damião com o Paranormal. Sua exposição alcançou dezoito por cento, e sua afinidade com Conhecimento despertou através da máscara. Seus conhecimentos investigativos, ocultistas e teóricos ultrapassaram os limites naturais que havia alcançado durante os anos anteriores.
+(2010 ~ 2020 | 41 ~ 52 anos)
 
-A máscara concedeu-lhe capacidades relacionadas à Expansão de Conhecimento e à Percepção Paranormal, além de uma manifestação própria de sua função, denominada Sentença do Executor, através da qual poderia materializar inscrições paranormais destinadas ao cumprimento das decisões coletivas.
+Durante a década seguinte, Damião dedicou-se a reconstruir sua história.
 
-Entretanto, aqueles poderes não lhe concediam autoridade para determinar sozinho quem deveria ser eliminado.
+Investigou os documentos deixados por Vasconcelos, procurou informações sobre seu desaparecimento e aprofundou suas pesquisas sobre a [[Venit]].
 
-Sua existência física estava subordinada ao Equilíbrio.
+Os registros que conseguiu reunir permitiram compreender parte da natureza da organização e sua oposição à preservação do Equilíbrio.
 
-As marcas deixadas pelo desgaste entrópico permaneceram em seu corpo, assim como suas lembranças, sentimentos e características individuais continuaram existindo dentro da Consciência Coletiva. Damião não havia deixado de existir como consciência. Havia renunciado ao direito de agir individualmente na Realidade.
+Também investigou o paradeiro das outras máscaras, procurando descobrir se os artefatos haviam sobrevivido à destruição da Seita.
 
-Durante as semanas seguintes, Teresa e Sebastião tentaram descobrir o paradeiro do filho. Helena procurou Anselmo, entrou em contato com o antigo empregador de Damião e visitou seu apartamento. Encontrou seus documentos, ferramentas, fotografias, cadernos e todos os objetos que havia acumulado durante anos de investigação.
+Nenhuma descoberta permitiu restabelecer sua conexão com a consciência coletiva.
 
-Mas não encontrou o irmão.
+Paralelamente, estudou possíveis maneiras de recuperar as propriedades da Perseguidora.
 
-Em dezembro de 1990, Helena retornou ao apartamento para recolher seus pertences. Entre os documentos espalhados sobre a escrivaninha, encontrou o Caderno de Investigações. Algumas páginas continham anotações sobre a ferrovia, nomes de pessoas que não conhecia e desenhos que não conseguia compreender.
+A máscara permanecia utilizável, mas suas capacidades não correspondiam àquelas que os registros atribuíam aos antigos integrantes da organização.
 
-Na última página escrita, encontrou uma anotação feita pouco antes do retorno de Augusto.
+Damião voltou a dedicar-se ao treinamento físico, ao combate e ao desenvolvimento de seus conhecimentos ritualísticos.
 
-“Quando tudo isso acabar, quero levar Vicente para conhecer o apartamento. Faz tempo que não passamos um dia juntos.”
+Não pretendia depender exclusivamente de um artefato que poderia deixar de funcionar.
 
-Helena fechou o caderno e guardou-o junto aos demais pertences do irmão.
+Ao longo daqueles anos, compreendeu que não precisava recuperar todas as suas lembranças para decidir o que faria com o restante de sua existência.
 
-Para a família Salles, Damião havia desaparecido sem deixar explicações. Sua vida profissional, sua independência financeira e seus vínculos pessoais haviam sido interrompidos. Não houve despedidas, e nenhuma promessa de proteção permanente havia sido estabelecida para aqueles que deixou para trás.
+Começou a reconstruir sua própria compreensão do Equilíbrio.
 
-Damião havia ingressado na Seita movido pela necessidade de proteger Vicente e pelo desejo de reparar as consequências de suas próprias escolhas. Acreditava que, ao submeter seus interesses individuais a uma consciência capaz de considerar diferentes perspectivas, poderia evitar que seus sentimentos determinassem novamente o destino de outras pessoas.
+Não como uma obrigação imposta por um acordo.
 
-Não sabia se aquela havia sido a escolha correta.
+Mas como uma convicção individual.
 
-Mas havia aceitado carregar suas consequências.
+---
 
-Enquanto Helena recolhia os últimos pertences do irmão, em um lugar que ela jamais conseguiria encontrar, Damião participava de uma discussão sobre acontecimentos que não possuíam qualquer relação com sua antiga vida.
+#### Capítulo VI — O Retorno ao Equilíbrio
 
-Uma decisão foi tomada.
+(2021 ~ 2026) | (52 ~ 58 anos)
 
-O Executor abriu os olhos.
+A Cidade dos Ossos
 
-Sua primeira missão havia começado.
-***
+(2021 ~ 2022 | 52 ~ 54 anos)
+
+Após anos investigando as atividades de Venit, Damião conseguiu estabelecer contato com indivíduos que frequentavam a [[Cidade dos Ossos]], transformada em um dos maiores epicentros paranormais do país, localizada em São Paulo.
+
+Apresentou-se como um investigador independente interessado na aquisição de conhecimentos ritualísticos.
+
+Evitava revelar sua antiga ligação com a Seita das Máscaras e mantinha a Perseguidora guardada.
+
+Durante suas visitas, conheceu ocultistas, comerciantes, pesquisadores e indivíduos pertencentes a diferentes organizações.
+
+Alguns utilizavam o Paranormal para sobreviver. Outros procuravam poder, conhecimento ou maneiras de satisfazer seus próprios desejos.
+
+Damião não condenava necessariamente aquelas práticas.
+
+Ele próprio utilizava o Paranormal.
+
+Entretanto, percebeu que determinados indivíduos estavam dispostos a comprometer a existência da Realidade para alcançar seus objetivos.
+
+Sem a Seita, quem estabeleceria os limites?
+
+Durante aquele período, adquiriu documentos e componentes ritualísticos, dedicando-se ao aprendizado de novas manifestações.
+
+Ao transcender, sua consciência foi tomada por inscrições douradas. Experimentou uma familiaridade inexplicável com informações que pareciam pertencer a uma existência anterior.
+
+Damião adquiriu afinidade com Conhecimento.
+
+Entre 2021 e 2022, aprendeu os seguintes rituais:
+
+- [[Terceiro Olho]].
+- [[Compreensão Paranormal]].
+- [[Hesitação Forçada]].
+- [[Perturbação]].
+- [[Cicatrização]].
+- [[Localização]].
+- [[Invadir Mente]].
+- [[Labirinto Mental]].
+- [[Aprimorar Físico]].
+
+Seu NEX alcançou 75%.
+
+A Relíquia Perdida
+
+(2023 ~ 2025 | 54 ~ 57 anos)
+
+Em maio de 2023, Damião encontrou referências à possibilidade de alcançar a Máscara do Desespero.
+
+A informação despertou seu interesse.
+
+Sabia que aquele artefato representava a Relíquia de Conhecimento e que sua manifestação permitiria o surgimento de um novo Magistrado.
+
+Durante os anos seguintes, aprofundou suas investigações sobre a Relíquia e os acontecimentos relacionados à antiga Seita das Máscaras.
+
+Começou também a registrar suas próprias reflexões.
+
+«O Equilíbrio não representa a ausência do Paranormal, assim como não representa a ausência de sofrimento.
+
+A Realidade e o Outro Lado existem. Nenhum desejo individual deveria determinar o fim de qualquer um deles.
+
+Não pretendo me tornar o Magistrado para governar aqueles que utilizam o Paranormal. Pretendo impedir que suas ambições comprometam a existência de todos.
+
+Talvez tenha sido por isso que aceitei aquele acordo em 1990.»
+
+Damião procurou Augusto Ferraz e compartilhou suas conclusões.
+
+— Existem pessoas que desejam destruir o Outro Lado. Existem outras que desejam transformar completamente a Realidade. Ambas acreditam possuir razões suficientes para isso.
+
+— E você acredita que pode impedi-las? — perguntou Augusto.
+
+— Sozinho? Não.
+
+Damião colocou a máscara danificada sobre a mesa.
+
+— Mas talvez exista uma maneira.
+
+— Você quer voltar para a Seita?
+
+— Não existe mais uma Seita para a qual eu possa voltar.
+
+Após alguns segundos, completou:
+
+— Quero me tornar o Magistrado.
+
+Durante os anos seguintes, Damião intensificou seus treinamentos.
+
+Aperfeiçoou seus rituais, desenvolveu suas capacidades físicas e adquiriu equipamentos que poderiam auxiliá-lo em futuros confrontos.
+
+Passou a combinar suas manifestações de Conhecimento com as capacidades remanescentes da Perseguidora, desenvolvendo um estilo de combate voltado à perseguição, à desorientação e à neutralização de adversários.
+
+Já não procurava simplesmente recuperar aquilo que havia perdido.
+
+Estava preparando-se para assumir uma nova responsabilidade.
+
+O Retorno ao Equilíbrio
+
+(2026 | 57 ~ 58 anos)
+
+Um rumor começou a circular pela Cidade dos Ossos.
+
+«A Exegese vai acontecer, e você poderá realizar um acordo com o Magistrado sem perder sua individualidade.»
+
+Damião procurou identificar a origem daquela informação.
+
+Descobriu que uma ocultista desmemoriada estava reunindo indivíduos experientes e poderosos para participar da [[Exegese]].
+
+Seu nome era Sofia Almeida.
+
+Sofia recordava sua saída do Orfanato Louvado Seja e algumas semanas posteriores. Entretanto, suas lembranças seguintes permaneciam seladas.
+
+Havia despertado com documentos referentes à Exegese e, desde então, procurava pessoas capazes de auxiliá-la a vencer o ritual.
+
+Damião reconheceu algo familiar naquela situação.
+
+Uma pessoa que possuía conhecimentos e capacidades, mas não conseguia explicar completamente suas origens.
+
+Durante o primeiro encontro, Sofia perguntou o motivo de seu interesse pela Relíquia.
+
+— Estou procurando uma maneira de restaurar o Equilíbrio.
+
+— Então ouviu sobre a Exegese.
+
+— Ouvi. Também ouvi que você está reunindo pessoas para participar.
+
+— Pessoas capazes de chegar ao final.
+
+Damião apresentou a Máscara da Perseguidora.
+
+Explicou sua antiga participação na Seita e os acontecimentos que haviam provocado a perda de suas lembranças.
+
+— Quero me tornar o Magistrado. Não por aquilo que poderei descobrir. Quero preservar o Equilíbrio, como fazia antigamente.
+
+Sofia observou o artefato.
+
+— Então talvez estejamos procurando a mesma oportunidade.
+
+Damião aceitou integrar o grupo que representaria o Sino do Conhecimento.
+
+O Sino do Conhecimento
+
+Durante os preparativos, Damião conheceu [[Aurelian Voss]], um filósofo e pesquisador que havia dedicado sua existência à compreensão das verdades fundamentais da Realidade.
+
+Aurelian desejava tornar-se o Magistrado para descobrir aquilo que existia por trás das regras que sustentavam a existência.
+
+Os dois rapidamente identificaram uma divergência entre suas convicções.
+
+Aurelian acreditava que toda verdade deveria ser descoberta.
+
+Damião considerava que determinadas verdades precisavam permanecer ocultas.
+
+Apesar disso, desenvolveram uma relação de respeito.
+
+Damião também conheceu [[Reina Brian]], uma caçadora paranormal que procurava recuperar as lembranças perdidas de sua filha Clara.
+
+Descobriram que ambos haviam conhecido Augusto Ferraz.
+
+Durante as semanas seguintes, compartilharam documentos relacionados à Corte Amarela, à antiga Exegese e à Máscara do Desespero.
+
+Reina passou a compreender as motivações de Damião e decidiu auxiliá-lo em sua possível ascensão.
+
+A última integrante era [[Paula Neral]], uma pesquisadora dedicada ao estudo de manifestações relacionadas à memória, à identidade e às Correntes da Realidade.
+
+Paula não pretendia recuperar uma pessoa ou adquirir poder sobre outras existências.
+
+Desejava que suas escolhas realmente lhe pertencessem.
+
+Cada integrante possuía suas próprias razões para participar.
+
+E todos compreendiam que alcançar a Máscara do Desespero exigiria muito mais do que poder paranormal.
+
+O Preço de se Tornar o Magistrado
+
+Durante os preparativos, Damião teve acesso às [[Leis Centrais]] da Exegese.
+
+Uma delas chamou particularmente sua atenção.
+
+«IX. UM DOS CINCO DEVERÁ VESTIR A MÁSCARA POR VONTADE PRÓPRIA ANTES DO FIM DO QUINTO DIA. AQUELE QUE O FIZER ABANDONARÁ SUA INDIVIDUALIDADE E SE TORNARÁ O NOVO MAGISTRADO.»
+
+Damião releu aquelas palavras.
+
+Durante anos, havia procurado recuperar uma existência que não conseguia recordar. Posteriormente, dedicou-se a reconstruir sua própria identidade.
+
+Agora, estava considerando abandonar voluntariamente aquilo que havia reconstruído.
+
+Aurelian percebeu sua expressão.
+
+— Você compreende o que está escrito?
+
+— Compreendo.
+
+— E ainda pretende vestir a Máscara?
+
+Damião guardou o documento.
+
+— Estou disposto a assumir essa responsabilidade.
+
+— Mesmo que não exista mais um Damião Salles depois disso?
+
+Damião permaneceu em silêncio durante alguns instantes.
+
+— O Equilíbrio não deveria depender da existência de Damião Salles.
+
+Aurelian compreendeu que aquele homem não procurava a Relíquia pelas mesmas razões que ele.
+
+Damião não desejava conhecer todas as verdades.
+
+Desejava assumir a responsabilidade por elas.
+
+Quando chegou o momento de participar da Exegese, Damião carregava consigo a Máscara da Perseguidora, ainda danificada.
+
+Não havia recuperado as lembranças de seus vinte anos na Seita.
+
+Não havia restaurado a consciência coletiva.
+
+E não sabia que a mulher responsável por reuni-los carregava as memórias daquele que havia destruído tudo aquilo que um dia representara.
+
+Ainda assim, estava disposto a seguir.
+
+Durante vinte anos, havia preservado o Equilíbrio por meio de um acordo.
+
+Dessa vez, faria isso por escolha própria.
+
+---
+#### DETALHES
+Ficha [[O Perseguidor do Impossível]]
+##### A EXEGESE — ACORDO
+
+Sino: Conhecimento.
+
+Posição: Familiar.
+
+Herdeiro: [[Aurelian Voss]].
+
+Familiares: [[Reina Brian]], [[Sofia Almeida]], [[Paula Neral]] e Damião Salles.
+
+Acordo:
+
+«Quer se tornar o Magistrado para preservar o Equilíbrio como fazia antigamente na Seita das Máscaras.»
+
+---
+
+##### PERSONALIDADE
+
+Damião é um homem observador, paciente e disciplinado. Costuma investigar as motivações das pessoas antes de determinar como deverá agir diante delas.
+
+Não considera o Paranormal inerentemente maligno, tampouco acredita que sua utilização deva ocorrer sem restrições.
+
+Defende a preservação do Equilíbrio acima dos interesses individuais, incluindo os próprios.
+
+Compreende que nem toda verdade precisa ser revelada e que determinadas informações podem provocar consequências irreversíveis quando transmitidas.
+
+Apesar de suas convicções, Damião não é indiferente ao sofrimento humano. Sua trajetória foi marcada por situações nas quais precisou reconhecer a diferença entre aquilo que desejava fazer e aquilo que considerava necessário.
+
+Seu maior conflito está relacionado à possibilidade de abandonar definitivamente sua individualidade após dedicar tantos anos à reconstrução de sua própria identidade.
+
+---
+
+##### SEGREDOS DO MESTRE
+
+- Damião possui todas as lembranças adquiridas entre 1990 e 2010, mas elas permanecem bloqueadas pela Máscara da Perseguidora.
+- A destruição completa da máscara permitirá que essas lembranças sejam recuperadas.
+- Damião desconhece essa condição.
+- As capacidades e os conhecimentos adquiridos durante sua participação na Seita foram preservados.
+- Os poderes concedidos pela Perseguidora permanecem disponíveis, embora drasticamente reduzidos.
+- O antigo acordo de proteção de sua família foi desfeito.
+- O Anátema que restringia suas intervenções deixou de existir.
+- Damião desconhece a verdadeira relação entre Sofia Almeida, Kish e Enkil.
+- Sua ascensão como Magistrado dependerá dos acontecimentos da Exegese.
+
+---
+
+“O Equilíbrio não deveria depender da existência de Damião Salles.”

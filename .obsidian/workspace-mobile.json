@@ -54,119 +54,77 @@
             }
           },
           {
-            "id": "e9fe37f6b469a522",
+            "id": "e06df143a01f1cad",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prompt para criar imagens.md",
+                "file": "Rádio Vale Livre.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Prompt para criar imagens"
+              "title": "Rádio Vale Livre"
             }
           },
           {
-            "id": "46c2c7b37988c09a",
+            "id": "51dd03344417b36a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rádio Serra Alta.md",
+                "file": "Alice S..md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rádio Serra Alta"
+              "title": "Alice S."
             }
           },
           {
-            "id": "5c198fdf0aaf1c60",
+            "id": "16fea3a26af066ab",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Luseta.md",
+                "file": "Dante Davo Ficha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Luseta"
+              "title": "Dante Davo Ficha"
             }
           },
           {
-            "id": "3539dcf2f3e12b00",
+            "id": "c164ac0cf0606e24",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Anátema Paranormal.md",
+                "file": "Thalia.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Anátema Paranormal"
+              "title": "Thalia"
             }
           },
           {
-            "id": "9d7246a9c10c72f3",
+            "id": "67dcdd125717b846",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Esquecido.md",
+                "file": "Sofia Almeida.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Esquecido"
-            }
-          },
-          {
-            "id": "7623d1c46b172493",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Damião Salles.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Damião Salles"
-            }
-          },
-          {
-            "id": "51b23af6f23e2652",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Máscara do Desespero.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Máscara do Desespero"
-            }
-          },
-          {
-            "id": "4712dc4d5f20715c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Santa Sombra.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Santa Sombra"
+              "title": "Sofia Almeida"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -247,7 +205,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "f27b5fa28ef63bb6",
@@ -259,7 +217,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Damião Salles.md",
+            "file": "Sofia Almeida.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -278,7 +236,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Prompt para criar imagens.md",
+            "file": "Sylas Dermon.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -326,34 +284,35 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "7623d1c46b172493",
+  "active": "67dcdd125717b846",
   "lastOpenFiles": [
-    "Santa Sombra.md",
+    "Fumiko (Akane) Kuti.md",
     "Sofia Almeida.md",
-    "Damião Salles.md",
-    "Grupos da Exegese.md",
-    "Corredores Silenciosos.md",
-    "Orfanato Louvado Seja.md",
-    "Máscara do Desespero.md",
-    "Derek Hutchins.md",
-    "Venit.md",
-    "Mecânicas e Criações.md",
-    "Paula Neral.md",
-    "Paula Nearl – A Inesquecíveis.md",
-    "Esquecido.md",
-    "Contaminação da Não Lembrança.md",
-    "Inimigos & Boss.md",
-    "A Membrana.md",
-    "Adaptação Paranormal.md",
-    "Sofia Almeida – A Esquecida.md",
-    "Aurelian Voss.md",
-    "Aurelian Voss – A Verdade.md",
-    "Reina Brian.md",
-    "Reina a Caçadora.md",
-    "Veredito.md",
-    "Ruptura.md",
+    "Alice S..md",
+    "Rádio Vale Livre.md",
+    "Dante Davo Ficha.md",
+    "Thalia.md",
+    "Expor ao Fim.md",
+    "Grimório Amaldiçoado do Saber.md",
+    "Thalia — A Arauta do Silêncio.md",
+    "Dante Davo.md",
+    "Ordo do Realitas (Base).md",
     "Anátema Paranormal.md",
-    "Transtornados.md",
+    "Mecânicas e Criações.md",
+    "Ficha da Missão – Investigação da Cidade Coroa Negra.md",
+    "Noite 3 — Noite dos Loucos.md",
+    "Horda de Sangue.md",
+    "A Grande Queda.md",
+    "Noite 1 — Dia dos Pecadores.md",
+    "Campanhas.md",
+    "Grupos da Exegese.md",
+    "Ordem Paranormal — Transgressão.md",
+    "Combustão.md",
+    "Lor dos Personagens.md",
+    "Santa Sombra.md",
+    "Arnaldo Fritz.md",
+    "Venit.md",
+    "Sem título 2.base",
     "Lana Lancaster.png",
     "Crescimento de Agressões.png",
     "Sem título 1.base",
@@ -375,7 +334,6 @@
     "Áudio Porta 4.3.wav",
     "Áudio Porta 4.wav",
     "Áudio Porta 3.wav",
-    "Áudio Porta 2.wav",
     "teste.canvas"
   ]
 }

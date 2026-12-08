@@ -374,7 +374,7 @@ A nova visão defendida por Jaser era diferente: ignorar o inimigo não o torna 
 
 #### 2020 — A Cisão da Ordem
 
- “O Nascimento da Ordo Puritatis”
+ “O Nascimento da [[Ordo Puritatis]]”
 
 A decisão de aceitar ocultistas provocou uma divisão imediata dentro da organização.
 

@@ -251,4 +251,13 @@ ___
 > E foi diante daquele rosto familiar, agora pertencente a alguém que se apresentava como Dante Davo, que os agentes perceberam que os acontecimentos de Coroa Negra estavam muito longe de terminar.
 ___
 #### CENA 1 – Distribuição
-> Vocês estão na pousada e Dante acaba de fazer uma proposta para vocês 
+> Vocês estão na pousada e Dante acaba de fazer uma proposta para vocês.
+___
+
+#### Conversa Com o Velho Que Sabe De Mais
+> Os Agentes Norato, Vivian e Henchi descem onde Dante acompanha eles, vocês ficam no quarto com Lampião e Lídia Castro. O que vocês fazem?
+___
+
+Lampião está disponível para conversar devido a sua condição, porém ele quer descansar e Lídia parece incrédula ao ver vocês fecharem um acordo com o Dante.
+___ 
+Após uma breve conversa Dante aparece solicitando que Luna, Yuri, Alice e Pedro o acompanhem para a [[Rádio Vale Livre]]
