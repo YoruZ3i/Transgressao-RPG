@@ -53,7 +53,7 @@ A verdadeira origem de Íris permanece desconhecida. Sua data de nascimento, 12 
 
 Durante seus primeiros anos, Íris foi mantida nas instalações de uma iniciativa clandestina conhecida como [[Projeto Montenegro]], onde era identificada como M-07.
 
-Os pesquisadores procuravam compreender a relação entre o elemento de [[Sangue]], os sentimentos humanos e a formação da identidade. Crianças eram submetidas a manifestações paranormais e estímulos emocionais artificiais, incluindo fotografias de famílias desconhecidas e informações destinadas a provocar vínculos afetivos que não correspondiam às suas experiências.
+Os pesquisadores procuravam compreender a relação entre o elemento de [[Elemento de Sangue]], os sentimentos humanos e a formação da identidade. Crianças eram submetidas a manifestações paranormais e estímulos emocionais artificiais, incluindo fotografias de famílias desconhecidas e informações destinadas a provocar vínculos afetivos que não correspondiam às suas experiências.
 
 Em 2008, os pesquisadores introduziram nos experimentos um relicário associado à [[Intenção]], manifestação resultante da coexistência entre Sangue e Conhecimento através do Medo.
 

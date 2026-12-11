@@ -1,5 +1,5 @@
 
-Manual de Criação de Lore
+# Manual de Criação de Lore
 
 Ordem Paranormal — Transgressão
 

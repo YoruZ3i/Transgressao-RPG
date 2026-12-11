@@ -65,7 +65,7 @@ EVACUAÇÃO TÁTICA
 
 CONJURAÇÃO PARANORMAL
 
-Íris pode conjurar rituais de primeiro e segundo círculos, possuindo afinidade com [[Sangue]].
+Íris pode conjurar rituais de primeiro e segundo círculos, possuindo afinidade com o [[Elemento de Sangue]].
 
 Não possui uma reserva de PE, mas possui um limite equivalente de 12 PE por conjuração. Os rituais preservam suas execuções originais.
 

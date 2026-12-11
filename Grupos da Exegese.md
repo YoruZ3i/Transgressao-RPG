@@ -28,8 +28,8 @@ Conhecimento + Sangue — desejo, identidade e escolha.
 | [[Valentina Moreau]] | Herdeira | Deseja assumir a Máscara para construir uma Realidade na qual ninguém precise sofrer por seus desejos.         |
 | [[Sylas Dermon]]     | Familiar | Deseja se tornar Magistrado para impedir que as Correntes da Realidade determinem o futuro dos Não Marcados.   |
 | [[Íris Montenegro]]  | Familiar | Busca descobrir se seus sentimentos são verdadeiros ou resultado de uma influência paranormal.                 |
-| Rafael Vilar         | Familiar | Pretende conquistar um acordo com o futuro Magistrado para libertar sua família de uma maldição.               |
-| Morgana Bellini      | Familiar | Entrou porque deseja experimentar o poder de uma Relíquia, mesmo sabendo que talvez perca sua individualidade. |
+| [[Rafael Vilar]]     | Familiar | Pretende conquistar um acordo com o futuro Magistrado para libertar sua família de uma maldição.               |
+| [[Morgana Bellini]]  | Familiar | Entrou porque deseja experimentar o poder de uma Relíquia, mesmo sabendo que talvez perca sua individualidade. |
 
 Conflito interno: Valentina deseja eliminar o sofrimento causado pelos desejos, enquanto Morgana acredita que o desejo é justamente aquilo que torna alguém humano.
 
