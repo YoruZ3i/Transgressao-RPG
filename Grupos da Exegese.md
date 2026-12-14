@@ -23,13 +23,13 @@ Inevitável. A ação é bem-sucedida automaticamente naquilo que pretendia real
 ### Sino da Intenção
 Conhecimento + Sangue — desejo, identidade e escolha.
 
-| Participante         | Posição  | Por que entrou na Exegese?                                                                                     |
-| -------------------- | -------- | -------------------------------------------------------------------------------------------------------------- |
-| [[Valentina Moreau]] | Herdeira | Deseja assumir a Máscara para construir uma Realidade na qual ninguém precise sofrer por seus desejos.         |
-| [[Sylas Dermon]]     | Familiar | Deseja se tornar Magistrado para impedir que as Correntes da Realidade determinem o futuro dos Não Marcados.   |
-| [[Íris Montenegro]]  | Familiar | Busca descobrir se seus sentimentos são verdadeiros ou resultado de uma influência paranormal.                 |
-| [[Rafael Vilar]]     | Familiar | Pretende conquistar um acordo com o futuro Magistrado para libertar sua família de uma maldição.               |
-| [[Morgana Bellini]]  | Familiar | Entrou porque deseja experimentar o poder de uma Relíquia, mesmo sabendo que talvez perca sua individualidade. |
+| Participante             | Posição  | Por que entrou na Exegese?                                                                                     |
+| ------------------------ | -------- | -------------------------------------------------------------------------------------------------------------- |
+| [[Valentina Moreau]]     | Herdeira | Deseja assumir a Máscara para construir uma Realidade na qual ninguém precise sofrer por seus desejos.         |
+| [[Sylas Dermon]]         | Familiar | Deseja se tornar Magistrado para impedir que as Correntes da Realidade determinem o futuro dos Não Marcados.   |
+| [[Íris Montenegro]]      | Familiar | Busca descobrir se seus sentimentos são verdadeiros ou resultado de uma influência paranormal.                 |
+| [[Rafael Vilar]]         | Familiar | Pretende conquistar um acordo com o futuro Magistrado para libertar sua família de uma maldição.               |
+| [[Morgana Bellini]] | Familiar | Entrou porque deseja experimentar o poder de uma Relíquia, mesmo sabendo que talvez perca sua individualidade. |
 
 Conflito interno: Valentina deseja eliminar o sofrimento causado pelos desejos, enquanto Morgana acredita que o desejo é justamente aquilo que torna alguém humano.
 
@@ -51,12 +51,12 @@ Conflito interno: Silas deseja libertar as pessoas da Predestinação, enquanto 
 ### Sino da Transmissão
 Conhecimento + Energia — informação, influência e consequências.
 
-| Participante     | Posição  | Por que entrou na Exegese?                                                                                                        |
-| ---------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Cassian Voltaire | Herdeiro | Deseja se tornar Magistrado para tornar o Conhecimento paranormal acessível a toda a humanidade.                                  |
-| Lívia Nakamura   | Familiar | Procura impedir a disseminação de uma informação paranormal capaz de destruir milhares de vidas.                                  |
-| Theo Albuquerque | Familiar | Busca transmitir uma descoberta que ninguém acredita ser verdadeira.                                                              |
-| Serena Blackwood | Familiar | Deseja encontrar a origem de uma mensagem paranormal que recebe desde a infância.                                                 |
-| Ícaro Medeiros   | Familiar | Pretende usar seu possível acordo com o Magistrado para apagar uma informação que ele próprio divulgou e que causou uma tragédia. |
+| Participante         | Posição  | Por que entrou na Exegese?                                                                                                        |
+| -------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| [[Cassian Voltaire]] | Herdeiro | Deseja se tornar Magistrado para tornar o Conhecimento paranormal acessível a toda a humanidade.                                  |
+| [[Lívia Nakamura]]   | Familiar | Procura impedir a disseminação de uma informação paranormal capaz de destruir milhares de vidas.                                  |
+| [[Theo Albuquerque]] | Familiar | Busca transmitir uma descoberta que ninguém acredita ser verdadeira.                                                              |
+| [[Serena Blackwood]] | Familiar | Deseja encontrar a origem de uma mensagem paranormal que recebe desde a infância.                                                 |
+| [[Ícaro Medeiros]]   | Familiar | Pretende usar seu possível acordo com o Magistrado para apagar uma informação que ele próprio divulgou e que causou uma tragédia. |
 
 Conflito interno: Cassian acredita que o Conhecimento deve circular livremente, enquanto Lívia considera que algumas informações podem se tornar perigosas quando transmitidas.

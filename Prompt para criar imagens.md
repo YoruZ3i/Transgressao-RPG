@@ -5,14 +5,14 @@ Masterpiece, best quality, highly detailed stylized character illustration, offi
 photorealistic, hyperrealistic, photograph, live action, realistic photography, 3D render, CGI, Unreal Engine, Blender, video game screenshot, plastic skin, excessive skin pores, anime, manga, chibi, cartoon, childish proportions, exaggerated anatomy, exaggerated muscles, distorted anatomy, oversized head, tiny hands, oversized hands, malformed hands, extra fingers, missing fingers, fused fingers, malformed feet, extra limbs, duplicated limbs, deformed body, bad anatomy, extreme facial expression, exaggerated eyes, overly simplified face, flat colors, cel shading, vector art, flat illustration, airbrush-only rendering, glossy digital art, overly polished 3D appearance, cinematic lighting, dramatic lens flare, volumetric lighting, neon glow, aura, magical glow, particles, excessive smoke, background scenery, environment, landscape, architecture, low detail, blurry, low resolution, messy lineart, rough sketch, unfinished artwork, watermark, text, logo.
 
 ###### Estrutura do personagem
-[Sexo] – 
-[Idade] – 
-[Biotipo] – 
-[Pele] – 
-[Cabelo] – 
-[Rosto] – 
-[Roupas] – 
-[Acessórios] – 
+[Sexo] – feminino 
+[Idade] – 18
+[Biotipo] – magra 
+[Pele] – parda 
+[Cabelo] – ondulado
+[Rosto] – óculos 
+[Roupas] – moletom calça larga
+[Acessórios] – pircing
 [Arma] – 
-[Cores predominantes] – 
-[Expressão] –
+[Cores predominantes] – vermelho, azul, verde
+[Expressão] – neutra

@@ -30,6 +30,7 @@ A seguir estão itens criados e adaptados
 - [[Empresas Fachada]]
 - [[Tribo — Kapinawá]]
 - [[Vila Umbra]]
+- [[Ordo do Realitas (Base)]]
 ##### Chefes e Fichas
 - [[Inimigos & Boss]]
 

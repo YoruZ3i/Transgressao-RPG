@@ -4,8 +4,7 @@ TODO DESEJO TEM UM PREÇO
 
 "Um oceano de carne e luz em constante transformação. Ondas de uma matéria incompreensível se contorcem, assumindo formas familiares e impossíveis. Sentimentos se misturam a explosões de cores, vozes e sensações que não deveriam existir. Tudo parece tão próximo, tão alcançável, como se as limitações da existência tivessem desaparecido. Aquilo que antes era apenas um desejo agora parece uma possibilidade. Basta estender a mão."
 
-A Manifestação Impossível
-
+##### A Manifestação Impossível
 A Tentação é uma manifestação paranormal originada da união impossível entre os elementos de Sangue e Energia, cuja coexistência é possibilitada pelo Medo.
 
 Não se trata de uma entidade independente do Outro Lado, mas de uma anomalia na manifestação dos elementos. Sua existência representa a convergência entre a intensidade dos sentimentos do Sangue e a capacidade de transformação da Energia.
@@ -18,8 +17,7 @@ O Sangue intensifica aquilo que se deseja, enquanto a Energia transforma as poss
 
 A Tentação não possui uma vontade própria. Seus efeitos são consequências da interação entre os elementos que a constituem, resultando em manifestações capazes de intensificar desejos, distorcer percepções e transformar a Realidade de maneiras imprevisíveis.
 
-Manifestação na Realidade
-
+##### Manifestação na Realidade
 A manifestação física da Tentação é uma matéria paranormal que apresenta simultaneamente características do líquido de Sangue e do plasma de Energia.
 
 Sua composição é viscosa, espessa e parcialmente translúcida, apresentando uma estrutura instável que se transforma constantemente. Pulsos luminosos percorrem sua superfície como impulsos elétricos atravessando veias e terminações nervosas.
@@ -30,8 +28,7 @@ A percepção dessa matéria pode variar de acordo com o indivíduo exposto a el
 
 Essa manifestação pode ser simultaneamente repulsiva e fascinante, provocando sensações contraditórias em uma mesma pessoa.
 
-Criaturas de Tentação
-
+##### Criaturas de Tentação
 Criaturas de Tentação são manifestações impossíveis que apresentam características de Sangue e Energia coexistindo em uma mesma estrutura paranormal.
 
 A bestialidade e a sensibilidade das criaturas de Sangue se misturam à natureza caótica e imprevisível das criaturas de Energia.
@@ -44,8 +41,7 @@ Algumas dessas criaturas podem provocar fascínio ou despertar desejos naqueles 
 
 Esses comportamentos não representam a vontade de uma entidade de Tentação, mas o resultado da coexistência instável entre Sangue e Energia.
 
-Rituais e Poderes
-
+##### Rituais e Poderes
 Rituais e poderes de Tentação estão associados à intensificação dos sentimentos e à transformação da Realidade em função de desejos e impulsos.
 
 Suas manifestações podem alterar sensações, modificar estruturas físicas, intensificar emoções e produzir experiências que ultrapassam as limitações naturais do corpo humano.
@@ -56,8 +52,7 @@ Um ritual de Tentação pode satisfazer o desejo de seu conjurador, mas a forma 
 
 A exposição prolongada a essas manifestações pode provocar uma necessidade crescente por estímulos, sensações e experiências extremas. Aquilo que anteriormente proporcionava satisfação pode se tornar progressivamente insuficiente.
 
-Características e Associações
-
+##### Características e Associações
 As manifestações de Tentação estão associadas a:
 
 - Cores: vermelho, carmesim, magenta, violeta e rosa intenso.
@@ -68,8 +63,7 @@ As manifestações de Tentação estão associadas a:
 - Aspectos comportamentais: impulsividade, compulsão, dependência, descontrole e inconsequência.
 - Aspectos conceituais: possibilidades, satisfação, transgressão, transformação e excessos.
 
-Consequências da Exposição à Tentação
-
+##### Consequências da Exposição à Tentação
 Por não constituir uma entidade independente, a Tentação não apresenta necessariamente uma afinidade própria. Entretanto, a exposição às suas manifestações pode provocar alterações que combinam características de Sangue e Energia.
 
 Alterações físicas:

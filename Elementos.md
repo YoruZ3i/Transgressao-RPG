@@ -79,7 +79,7 @@ Uma união entre dois elementos sendo só possível pelo elemento de Medo. A jun
 - [ ] Escolhas guiadas pelos desejos e vícios.
 
 - [ ] [[Sigilos de Eloquência]] que invocam o Elemento de Tentação.
-##### [[Elemento de Dissolução]]
+##### [[Elemento de Predestinação]]
 Uma união entre dois elementos sendo só possível pelo elemento de Medo. A junção de Conhecimento e Morte formam Dissolução:
 
 - [ ] Deterioração da memória de alguém ou algo.
