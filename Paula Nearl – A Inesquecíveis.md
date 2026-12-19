@@ -1,201 +1,94 @@
-VD 100 — HUMANA — MÉDIA
+HUMANA • MÉDIA • Conhecimento • VD 160
 
-Pesquisadora Paranormal • Afinidade com Conhecimento
+SENTIDOS – Percepção às Cegas | Percepção de Conhecimento
+Percepção: 4d20+15 | Iniciativa: 3d20+10
 
----
+DEFESA 25
 
-SENTIDOS
+ | Fortitude: 2d20+10 | Reflexos: 3d20+10 | Vontade: 4d20+15 |
 
-Percepção: 4d20+15
-Iniciativa: 3d20+10
+PONTOS DE VIDA  220 | Machucado: 110
+RESISTÊNCIAS: Morte 5, Conhecimento 15.
+IMUNIDADES: Nenhuma.
 
-Percepção às cegas (Médio), Percepção de Conhecimento (Médio).
-
-DEFESA
-
-Defesa: 25
-DT: 27
-
-- Fortitude: 2d20+10
-- Reflexos: 3d20+10
-- Vontade: 4d20+15
-
-PONTOS DE VIDA
-
-PV: 200 | Machucado: 100
-
-Resistências: Morte 5, Conhecimento 15.
-
-Imunidades: Nenhuma.
-
-Vulnerabilidades: Nenhuma.
-
-ATRIBUTOS
-
-AGI| FOR| INT| PRE| VIG
-3| 2| 5| 4| 2
+**ATRIBUTOS**
+AGI 3 | FOR 2 | INT 5 | PRE 4 | VIG 2
 
 PERÍCIAS
-
-Perícia| Teste
-Acrobacia| 3d20+10
-Adestramento| 4d20
-Artes| 4d20
-Atletismo| 2d20+10
-Atualidades| 5d20+10
-Ciências| 5d20+15
-Crime| 3d20
-Diplomacia| 4d20+10
-Enganação| 4d20+5
-Furtividade| 3d20+5
-Intimidação| 4d20+5
-Intuição| 4d20+10
-Investigação| 5d20+15
-Luta| 2d20+10
-Medicina| 5d20+10
-Ocultismo| 5d20+20
-Pilotagem| 3d20
-Pontaria| 3d20+10
-Profissão (Pesquisadora Paranormal)| 5d20+10
-Religião| 4d20+10
-Sobrevivência| 5d20+10
-Tática| 5d20+15
-Tecnologia| 5d20+15
+Acrobacia | 3d20+10
+Atletismo | 2d20+10
+Atualidades | 5d20+10
+Ciências | 5d20+15
+Diplomacia | 4d20+10
+Enganação | 4d20+5
+Furtividade | 3d20+5
+Intimidação | 4d20+5
+Intuição | 4d20+10
+Investigação | 5d20+15
+Luta | 2d20+10
+Medicina | 5d20+10
+Ocultismo | 5d20+20
+Pilotagem | 3d20
+Pontaria | 3d20+10
+Profissão (Pesquisadora Paranormal) | 5d20+10
+Religião | 4d20+10
+Sobrevivência | 5d20+10
+Tática | 5d20+15
+Tecnologia | 5d20+15
 
 DESLOCAMENTO
 
 12m | 8 quadrados
 
----
-
-HABILIDADES PASSIVAS
-
-ALÉM DOS SENTIDOS
-
-A exposição prolongada ao Conhecimento modificou a maneira como Paula percebe o ambiente ao seu redor.
-
-Paula possui Percepção às Cegas e Percepção de Conhecimento em alcance médio. Ela consegue identificar a presença e localização aproximada de manifestações ativas de Conhecimento, mesmo quando não consegue enxergá-las diretamente.
+##### ALÉM DOS SENTIDOS
+A exposição prolongada ao Conhecimento modificou a maneira como Paula percebe o ambiente ao seu redor. Paula possui Percepção às Cegas e Percepção de Conhecimento em alcance médio. Ela consegue identificar a presença e localização aproximada de manifestações ativas de Conhecimento, mesmo quando não consegue enxergá-las diretamente.
 
 Essa percepção não permite ler pensamentos, conhecer automaticamente habilidades ou enxergar através de qualquer barreira.
 
-PADRÕES DE COMPORTAMENTO
-
+##### PADRÕES DE COMPORTAMENTO
 Os anos perseguindo manifestações paranormais ensinaram Paula a reconhecer padrões de agressão e identificar comportamentos repetitivos.
 
 Sempre que um adversário utilizar a mesma ação de agressão contra Paula em duas rodadas consecutivas, ela recebe +2 na Defesa contra aquela ação pelo restante da cena.
 
 O bônus não é cumulativo para uma mesma ação.
 
-CONJURAÇÃO RACIONAL
-
-Paula compreende a estrutura dos rituais que conjura, utilizando seu conhecimento teórico para preservar a estabilidade de suas manifestações.
-
-Paula recebe +5 em testes de Ocultismo realizados para conjurar rituais sob condições adversas.
+##### CONJURAÇÃO RACIONAL
+Paula compreende a estrutura dos rituais que conjura, utilizando seu conhecimento teórico para preservar a estabilidade de suas manifestações.Paula recebe +5 em testes de Ocultismo realizados para conjurar rituais sob condições adversas.
 
 Além disso, recebe +2 na DT de seus rituais de Conhecimento.
 
----
-
-AÇÕES
+#### AÇÕES
+PADRÃO ◆ AGREDIR
+FACA DE COMBATE | CaC | ×2 |
+Teste: 2d20+10 (18/x2) | Dano: 2d6+10 de Corte.
 
 PADRÃO ◆ AGREDIR
-
-FACA DE COMBATE
-
-Corpo a corpo ×2
-
-Teste: 2d20+10 | Crítico: 18/x2
-
-Dano: 2d6+10 de Corte.
+PISTOLA | Curto | ×2 |
+Teste: 3d20+10 (18/x2) | Dano: 2d12+15 Balístico.
 
 PADRÃO ◆ AGREDIR
-
-PISTOLA
-
-Alcance curto ×2
-
-Teste: 3d20+10 | Crítico: 18/x2
-
-Dano: 2d12+15 Balístico.
-
-PADRÃO ◆ AGREDIR
-
-INSCRIÇÕES DA RUPTURA
-
-Alcance médio ×1
-
-Teste: 5d20+20 | Crítico: 20/x2
-
-Dano: 4d8+20 de Conhecimento.
+INSCRIÇÕES DA RUPTURA | Médio |
+Teste: 5d20+20 (20/x2) | Dano: 4d8+20 de Conhecimento.
 
 Paula manifesta inscrições douradas que atingem seus adversários, causando dano paranormal.
 
-LIVRE ◆ ORIENTAÇÃO ESTRATÉGICA
-
+##### LIVRE ◆ ORIENTAÇÃO ESTRATÉGICA
 Utilizando sua experiência em expedições paranormais, Paula identifica oportunidades e orienta seus aliados durante o confronto.
 
-Escolhe um aliado em alcance médio capaz de ouvi-la. Esse aliado recebe +5 em seu próximo teste de ataque ou resistência, à escolha de Paula.
+Escolhe um aliado em alcance médio capaz de ouvi-la. Esse aliado recebe +5 em seu próximo teste de ataque ou resistência, à escolha de Paula. O benefício dura até o início do próximo turno de Paula e não é cumulativo. **Uma vez por rodada**.
 
-O benefício dura até o início do próximo turno de Paula e não é cumulativo.
+##### REAÇÃO ◆ INTERFERÊNCIA PARANORMAL
+Ao perceber a conjuração de um ritual, Paula manifesta inscrições de Conhecimento que interferem em sua estrutura. Quando um adversário em alcance médio conjurar um ritual, Paula pode realizar um teste de Ocultismo oposto ao teste de Ocultismo do conjurador. Caso Paula vença, reduz a DT daquele ritual em 5. Caso o ritual não possua DT de resistência, esta reação não pode ser utilizada. **Uma vez por rodada**.
 
-Limite: uma vez por rodada.
-
-REAÇÃO ◆ INTERFERÊNCIA PARANORMAL
-
-Ao perceber a conjuração de um ritual, Paula manifesta inscrições de Conhecimento que interferem em sua estrutura.
-
-Quando um adversário em alcance médio conjurar um ritual, Paula pode realizar um teste de Ocultismo oposto ao teste de Ocultismo do conjurador.
-
-Caso Paula vença, reduz a DT daquele ritual em 5. Caso o ritual não possua DT de resistência, esta reação não pode ser utilizada.
-
-Limite: uma vez por rodada.
-
-REAÇÃO ◆ MOVIMENTO CALCULADO
-
+##### REAÇÃO ◆ MOVIMENTO CALCULADO
 Paula reconhece a trajetória de um ataque e utiliza o momento da agressão para se reposicionar.
 
-Quando um adversário errar um ataque contra Paula, ela pode se deslocar até 6m (4 quadrados) sem gastar uma ação de movimento e sem provocar ataques de oportunidade.
+Quando um adversário errar um ataque contra Paula, ela pode se deslocar até 6m (4 quadrados) sem gastar uma ação de movimento. Uma vez por rodada.
 
-Limite: uma vez por rodada.
-
-PADRÃO ◆ CAMPO DE INSTABILIDADE
-
-Paula espalha inscrições pelo ambiente, criando uma região de interferência que dificulta a manifestação de rituais.
-
-Alcance: Médio.
-
-Área: Esfera de 6m de raio.
-
-Duração: 3 rodadas.
-
-Qualquer outro conjurador dentro da área deve realizar um teste de Ocultismo DT 27 antes de conjurar um ritual. Caso falhe, perde a ação utilizada na tentativa, mas não gasta os pontos de esforço do ritual.
-
-Paula não é afetada pelo próprio campo, mas seus aliados são.
-
-Limite: uma vez por cena.
-
-PADRÃO ◆ PONTO DE RUPTURA
-
-Paula concentra suas inscrições paranormais em um ponto específico da manifestação inimiga, comprometendo temporariamente suas defesas.
-
-Alcance: Médio.
-
-Resistência: Vontade DT 27.
-
-Dano: 3d8+10 de Conhecimento.
-
-Em caso de falha, o alvo sofre o dano integral, recebe –5 na Defesa e tem suas resistências a dano reduzidas em 5 até o final do próximo turno de Paula.
-
-Em caso de sucesso, sofre metade do dano, sem receber as penalidades.
-
-As resistências não podem ser reduzidas abaixo de zero. As penalidades não são cumulativas.
-
-Limite: duas vezes por cena.
-
----
-
-RITUAIS
-
+##### PADRÃO ◆ CAMPO DE INSTABILIDADE
+Paula espalha inscrições pelo ambiente, criando uma região de interferência que dificulta a manifestação de rituais. Em um ponto de até 18 metros uma esfera de 6 metros é criada onde dura 3 Rodadas e dificulta a conjuração de rituais. Qualquer outro conjurador dentro da área deve realizar um teste de Ocultismo DT 27 antes de conjurar um ritual. Caso falhe, perde a ação utilizada na tentativa, mas não gasta os pontos de esforço do ritual. Paula não é afetada pelo próprio campo, mas seus aliados são. **Uma vez por cena**.
+____
+#### RITUAIS
 DT de conjuração: 27.
 
 DT de rituais de Conhecimento: 29.

@@ -2143,4 +2143,4 @@ E ainda não sabia se o desejo que a conduzia até Carcosa era verdadeiramente s
 
 Estava disposta a descobrir.
 ***
-Ficha [[Paula Nearl – A Inesquecíveis]] 
+# Ficha [[Paula Nearl – A Inesquecíveis]] 

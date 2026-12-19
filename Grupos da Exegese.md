@@ -51,12 +51,11 @@ Conflito interno: Silas deseja libertar as pessoas da Predestinação, enquanto 
 ### Sino da Transmissão
 Conhecimento + Energia — informação, influência e consequências.
 
-| Participante         | Posição  | Por que entrou na Exegese?                                                                                                        |
-| -------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| [[Cassian Voltaire]] | Herdeiro | Deseja se tornar Magistrado para tornar o Conhecimento paranormal acessível a toda a humanidade.                                  |
-| [[Lívia Nakamura]]   | Familiar | Procura impedir a disseminação de uma informação paranormal capaz de destruir milhares de vidas.                                  |
-| [[Theo Albuquerque]] | Familiar | Busca transmitir uma descoberta que ninguém acredita ser verdadeira.                                                              |
-| [[Serena Blackwood]] | Familiar | Deseja encontrar a origem de uma mensagem paranormal que recebe desde a infância.                                                 |
-| [[Ícaro Medeiros]]   | Familiar | Pretende usar seu possível acordo com o Magistrado para apagar uma informação que ele próprio divulgou e que causou uma tragédia. |
+| Participante         | Posição  | Por que entrou na Exegese?                                                                                                   |
+| -------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| [[Cassian Voltaire]] | Herdeiro | Deseja fazer um acordo para tornar o Conhecimento paranormal acessível a toda a humanidade.                                  |
+| [[Lívia Nakamura]]   | Familiar | Deseja Esquecer totalmente o [[Outro Lado]], onde ela quer viver uma vida comum e simples.                                   |
+| [[Theo Albuquerque]] | Familiar | Busca o acordo para ter uma oportunidade de saber onde está a pessoa em que tirou tudo de importante em sua vida.            |
+| [[Serena Blackwood]] | Familiar | Deseja Saber mais sobre o Outro Lado entender como ele funciona sem se transformar em uma criatura ou morrer neste processo. |
+| [[Ícaro Medeiros]]   | Familiar | Busca fazer um acordo para proteger sua família do Outro Lado e que eles não sejam afetados por ele.                         |
 
-Conflito interno: Cassian acredita que o Conhecimento deve circular livremente, enquanto Lívia considera que algumas informações podem se tornar perigosas quando transmitidas.

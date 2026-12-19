@@ -1,12 +1,6 @@
+PESSOA • MÉDIA • VD 160
 
-Damião Salles — A Perseguidora
-
-VD 140
-
-PESSOA • MÉDIA
-
-SENTIDOS — Percepção da Realidade
-
+SENTIDOS — Comun
 | Percepção 5d20+15 | Iniciativa 4d20+10 |
 
 Fortitude 3d20+5 | Reflexos 4d20+10 | Vontade 5d20+15
@@ -15,12 +9,10 @@ PONTOS DE VIDA 280 | Machucado 140
 
 DEFESA 31
 
-ATRIBUTOS
-
+**ATRIBUTOS**
 AGI 4 | FOR 3 | INT 5 | PRE 5 | VIG 3
 
 PERÍCIAS
-
 Acrobacia 4d20+10
 Adestramento 5d20+0
 Artes 5d20+5
@@ -52,12 +44,7 @@ Vontade 5d20+15
 
 DESLOCAMENTO 12m | 8q
 
----
-
-HABILIDADES
-
-PARADOXO ABSOLUTO
-
+#### PARADOXO ABSOLUTO
 Uma vez por rodada, quando um ser em alcance médio, incluindo o próprio portador, estiver prestes a realizar uma ação, Damião pode declarar que aquela ação é Impossível ou Inevitável, antes que seu resultado seja determinado.
 
 - Impossível. A ação falha automaticamente naquilo que pretendia realizar, independentemente das capacidades, habilidades ou bônus do ser que a executou.
@@ -65,34 +52,28 @@ Uma vez por rodada, quando um ser em alcance médio, incluindo o próprio portad
 
 A Realidade reconhece temporariamente a declaração de Damião como uma verdade absoluta, mesmo que contradiga suas próprias regras.
 
-MÁSCARA DA PERSEGUIDORA
-
+#### MÁSCARA DA PERSEGUIDORA
 Apesar dos danos sofridos durante a destruição da Seita das Máscaras, a Perseguidora ainda conserva parte de suas propriedades paranormais.
 
 Enquanto estiver utilizando a máscara, Damião possui resistência a dano físico e paranormal 5, podendo utilizar as ações Travessia das Sombras e Convocação da Perseguidora.
 
-CONHECIMENTOS PRESERVADOS
-
+#### CONHECIMENTOS PRESERVADOS
 Embora não possua acesso às lembranças de seu período na Seita das Máscaras, Damião conserva os conhecimentos adquiridos durante aqueles vinte anos.
 
 Uma vez por rodada, Damião pode rolar novamente um teste de Investigação, Ocultismo ou Religião, mantendo o novo resultado.
 
-CONSCIÊNCIA INABALÁVEL
-
+#### CONSCIÊNCIA INABALÁVEL
 Damião recebe +5 em testes de resistência contra efeitos que tentem controlar sua mente, modificar suas lembranças ou alterar suas percepções.
 
-PERCEPÇÃO DO CONHECIMENTO
-
+#### PERCEPÇÃO DO CONHECIMENTO
 Damião recebe +5 em testes de Investigação e Ocultismo realizados para identificar propriedades, habilidades e vulnerabilidades de manifestações paranormais.
 
-VEREDITO
-
+#### VEREDITO
 Damião possui uma espada paranormal de Conhecimento, constituída por uma lâmina de metal escurecido, marcada por sigilos dourados que percorrem toda a sua extensão.
 
 Veredito não corta exclusivamente a matéria, mas também as informações que determinam as propriedades daquilo que atinge, permitindo que Damião utilize a ação Excisão do Conhecimento.
 
-CONJURAÇÃO
-
+#### CONJURAÇÃO
 Damião pode conjurar seus rituais sem gastar PE, respeitando seus requisitos de execução e aprimoramento (DT 24).
 
 1º Círculo
@@ -113,13 +94,10 @@ Damião pode conjurar seus rituais sem gastar PE, respeitando seus requisitos de
 
 ---
 
-AÇÕES
-
+#### AÇÕES
 PADRÃO ❖ AGREDIR
-
-| VEREDITO — Corpo a corpo — 2x |
-
-Teste 3d20+15 | Dano 2d12+8 Corte + 2d12 Conhecimento | Crítico 19/x2
+| VEREDITO | CaC | 2x |
+Teste 3d20+15 (19/x2) | Dano 2d12+15 Corte + 2d12 Conhecimento | Crítico 19/x2
 
 | ATAQUE DESARMADO — Corpo a corpo — 2x |
 

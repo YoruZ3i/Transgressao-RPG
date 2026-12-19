@@ -26,136 +26,188 @@ A seguir estão criaturas do Elemento de Tentação (Sangue e Energia):
 A seguir estão criaturas do Elemento de Obliteracão (Conhecimento e Morte):
 
 ___
-#### Modelos para Pessoas
+# Modelos para Pessoas
+Pessoa • Média • 
+[Nome do Personagem]
 PESSOA • MÉDIA
 
-SENTIDOS - [Como Vê o Mundo]
-| Percepção Pred20+ | Iniciativa Agid20+ | 
+NÍVEL xx | PATAMAR xx
+[[Perfil]] xx | VOCAÇÃO xx
 
-Fortitude Vigd20+ | Reflexos Agid20+ | Vontade Pred20+
+SENTIDOS — [Como vê o mundo]
+Percepção dX+dX
 
 PONTOS DE VIDA xx | Machucado xx
+PONTOS DE DETERMINAÇÃO xx
+PONTOS DE ARMADURA xx
 
-DEFESA 
+LESÃO dX+dX | TRAUMA dX+dX
 
 **ATRIBUTOS**
-AGI Agi FOR For INT Int PRE Pre VIG Vig
+FÍSICO dX | MENTE dX | EMOÇÃO dX
 
 **PERÍCIAS**
-Acrobacia Agid20+
-Adestramento Pred20+
-Artes Pred20+
-Atletismo Ford20+
-Atualidades Intd20+
-Ciências Intd20
-Crime Agid20+
-Diplomacia Pred20+
-Enganação Pred20+
-Fortitude Vigd20+
-Furtividade Agid20+
-Iniciativa Agid20+
-Intimidação Pred20+
-Intuição Pred20+
-Investigação Intd20+
-Luta Ford20+
-Medicina Intd20+
-Ocultismo Intd20+
-Percepção Pred20+
-Pilotagem Agid20+
-Pontaria Agid20+
-Profissão Intd20+
-Reflexos Agid20+
-Religião Pred20+
-Sobrevivência Intd20+
-Tática Intd20+
-Tecnologia Intd20+
-Vontade Pred20+
 
-DESLOCAMENTO 9m |
+FÍSICO
+Acrobacia d4
+Atletismo d4
+Crime d4
+Furtividade d4
+Luta d4
+Pontaria d4
+Vigor d4
 
-[Habilidades]
-##### AÇÕES
-PADRÃO ❖ AGREDIR
-|Nome do Ataque/Alcance/Quantidade|
-Teste Ford20+ | Dano
-###### LIVRE ❖
+EMOÇÃO
+Disciplina d4
+Enganação d4
+Intimidação d4
+Intuição d4
+Persuasão d4
 
-###### REAÇÃO ❖
+MENTE
+Aptidão (Artes) d4
+Aptidão (Atualidades) d4
+Aptidão (Burocracia) d4
+Aptidão (Exatas) d4
+Aptidão (Humanas) d4
+Aptidão (Tática) d4
+Máquinas d4
+Medicina d4
+Ocultismo d4
+Percepção d4
+Pesquisa d4
+Sobrevivência d4
+Tecnologia d4
 
-###### MOVIMENTO ❖
+---
 
-###### PADRÃO ❖
+#### HABILIDADES
 
-###### COMPLETA ❖
+##### [Habilidade de Vocação]
+[Descrição]
 
-##### Inventário
-___
-#### Modelos para Criaturas/Entidades
-Elemento Principal: 
-Elementos Complementares:
+##### [Habilidade de Perfil]
+[Descrição]
 
-CRIATURA ◆ MÉDIA • VD ×××
+##### [Habilidade de Nível]
+[Descrição]
 
-SENTIDOS - [Como Vê o Mundo]
-| Percepção Pred20+ | Iniciativa Agid20+ | 
+##### [Habilidade Especial]
+[Descrição]
 
-Fortitude Vigd20+ | Reflexos Agid20+ | Vontade Pred20+
+---
 
-PONTOS DE VIDA xx | Machucado xx
+#### AÇÕES
+
+##### CORPO A CORPO ❖ AGREDIR
+| Arma | Alcance | Quantidade |
+Teste dX+dX | Dano RA+X
+
+##### À DISTÂNCIA ❖ AGREDIR
+| Arma | Alcance | Quantidade |
+Teste dX+dX | Dano RA+X
+
+##### GERAL ❖ [Nome da Ação]
+[Descrição]
+
+##### LIVRE ❖ [Nome da Ação]
+[Descrição]
+
+##### REAÇÃO ❖ [Nome da Habilidade]
+[Descrição]
+
+---
+#### RELAÇÕES
+- [Personagem] — Grau X
+
+#### INVENTÁRIO
+Espaços ocupados: xx/xx
+- 
+
+---
+# Modelos para Criaturas/Entidades
+[Nome da Criatura]
+CRIATURA • [TAMANHO] • [CATEGORIA DE AMEAÇA] 
+
+ELEMENTO PRINCIPAL
+ELEMENTOS SECUNDÁRIOS
+
+**PRESENÇA ATERRADORA**
+Dano de Determinação xdx | Disciplina DT xx
+[Descrição]
+
+SENTIDOS – [Como vê o Mundo]
+Percepção dX+dX
+
+PONTOS DE VIDA xx
 REDUÇÃO DE DANO xx
-RESISTÊNCIAS xx
-VULNERABILIDADE xx
-
-DEFESA xx
+IMUNIDADES xx
 
 **ATRIBUTOS**
-AGI Agi FOR For INT Int PRE Pre VIG Vig
+FÍSICO dX | MENTE dX | EMOÇÃO dX
 
 **PERÍCIAS**
-Acrobacia Agid20+
-Adestramento Pred20+
-Artes Pred20+
-Atletismo Ford20+
-Atualidades Intd20+
-Ciências Intd20
-Crime Agid20+
-Diplomacia Pred20+
-Enganação Pred20+
-Fortitude Vigd20+
-Furtividade Agid20+
-Iniciativa Agid20+
-Intimidação Pred20+
-Intuição Pred20+
-Investigação Intd20+
-Luta Ford20+
-Medicina Intd20+
-Ocultismo Intd20+
-Percepção Pred20+
-Pilotagem Agid20+
-Pontaria Agid20+
-Profissão Intd20+
-Reflexos Agid20+
-Religião Pred20+
-Sobrevivência Intd20+
-Tática Intd20+
-Tecnologia Intd20+
-Vontade Pred20+
+Acrobacia dX
+Atletismo dX
+Luta dX
+Pontaria dX
+Percepção dX
+Intuição dX
+Disciplina dX
+Furtividade dX
+Vigor dX
 
-DESLOCAMENTO 9m |
-
-[Habilidades]
-##### AÇÕES
-PADRÃO ❖ AGREDIR
-|Nome do Ataque/Alcance/Quantidade|
-Teste | Dano
-###### LIVRE ❖
-
-###### REAÇÃO ❖
-
-###### MOVIMENTO ❖
-
-###### PADRÃO ❖
-
-###### COMPLETA ❖
-
+---
+##### Origem
+[Como a criatura surgiu?]
+##### Comportamento
+[Como a criatura age?]
+##### Objetivo
+[O que ela pretende fazer?]
 ___
+##### HABILIDADES
+
+##### [Habilidade Passiva]
+[Descrição]
+
+##### [Habilidade Especial]
+[Descrição]
+
+---
+
+#### AÇÕES
+
+##### CORPO A CORPO ❖ [Nome do Ataque]
+Alcance CaC
+Teste dX+dX | Dano RA+X
+
+##### À DISTÂNCIA ❖ [Nome do Ataque]
+Alcance Curto/Médio/Longo/Extremo
+Teste dX+dX | Dano RA+X
+
+##### GERAL ❖ [Nome da Ação]
+[Descrição]
+
+##### REAÇÃO ❖ [Nome da Habilidade]
+[Descrição]
+
+---
+
+###### COMPORTAMENTO EM COMBATE
+
+- Rodada 1:
+- Rodada 2:
+- Rodada 3:
+
+---
+
+#### ENIGMA DE MEDO
+
+**Origem da manifestação:**
+[Descrição]
+
+**Condição para resolução:**
+[Descrição]
+
+**Consequências da resolução:**
+[Descrição]

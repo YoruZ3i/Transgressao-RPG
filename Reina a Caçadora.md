@@ -1,23 +1,19 @@
-PESSOA • MÉDIA • CONHECIMENTO • VD 100
+PESSOA • MÉDIA • CONHECIMENTO 
 
 SENTIDOS — Sentidos Comuns
-
 | Percepção 3d20+10 | Iniciativa 3d20+5 |
 
 Fortitude 2d20+5 | Reflexos 3d20+5 | Vontade 3d20+10
 
-PONTOS DE VIDA 200 | Machucado 100
+DEFESA 28
 
-DEFESA 25
+PONTOS DE VIDA 220 | Machucado 110
 
-ATRIBUTOS
-
+**ATRIBUTOS**
 AGI 3 | FOR 1 | INT 4 | PRE 3 | VIG 2
 
 PERÍCIAS
-
 Acrobacia 3d20+5
-Adestramento 3d20+0
 Artes 3d20+5
 Atletismo 1d20+5
 Atualidades 4d20+10
@@ -78,7 +74,7 @@ Teste 3d20+10 | Dano 2d6+10 corte | Crítico 19/x2
 Uma vez por rodada, ao acertar um disparo, Reina pode marcar o alvo com um sigilo de Conhecimento. Até o início de seu próximo turno, recebe +5 em testes de Percepção e Investigação relacionados ao alvo, que não pode se esconder dela por meios exclusivamente mundanos.
 
 ##### REAÇÃO ❖ INTERROMPER CONJURAÇÃO
-Quando uma pessoa adjacente a Reina conjura um ritual, ele pode realizar um ataque com Ruptura como reação. Caso acerte, o alvo deve realizar um teste de Vontade (DT 25). Se falhar, sua conjuração é interrompida.Esta habilidade pode ser utilizada uma vez por rodada.
+Quando uma pessoa adjacente a Reina conjura um ritual, ele pode realizar um ataque com Ruptura como reação. Caso acerte, o alvo deve realizar um teste de Vontade (DT 25). Se falhar, sua conjuração é interrompida. **Esta habilidade pode ser utilizada uma vez por rodada**.
 
 ##### REAÇÃO ❖ PRESERVAR INDIVIDUALIDADE
 Quando Reina ou um aliado em alcance curto sofre um efeito de manipulação mental, Reina pode utilizar seu grimório para conceder +5 no teste de resistência contra aquele efeito.
@@ -91,23 +87,27 @@ Reina escolhe um alvo em alcance médio e realiza um teste de Ocultismo contra a
 ##### PADRÃO ❖ SENTENÇA DO JULGAMENTO
 Uma vez por rodada, o portador pode consumir três sigilos inscritos em um alvo em alcance médio para manifestar uma das seguintes sentenças:
 
-I — Sentença da Destruição. As informações que constituem a existência do alvo são fragmentadas, causando 4d10 pontos de dano de Conhecimento. Um teste de Vontade reduz o dano à metade.
+###### I — Sentença da Destruição
+As informações que constituem a existência do alvo são fragmentadas, causando 4d10 pontos de dano de Conhecimento. Um teste de Vontade (DT 27) reduz o dano à metade.
 
-II — Sentença da Submissão. O Conhecimento interfere nos comandos que governam os movimentos do alvo, causando 2d10 pontos de dano de Conhecimento e deixando-o Atordoado por uma rodada. Um teste de Vontade reduz o dano à metade e evita a condição.
+###### II — Sentença da Submissão
+O Conhecimento interfere nos comandos que governam os movimentos do alvo, causando 2d10 pontos de dano de Conhecimento e deixando-o Atordoado por uma rodada. Um teste de Vontade (DT 27) reduz o dano à metade e evita a condição.
 
-III — Sentença da Fragilidade. As informações responsáveis pelas defesas do alvo são temporariamente comprometidas. O alvo sofre –5 na Defesa e tem suas resistências a dano reduzidas em 10 pontos, até o início do segundo turno seguinte do portador. Vontade anula.
+###### III — Sentença da Fragilidade
+As informações responsáveis pelas defesas do alvo são temporariamente comprometidas. O alvo sofre –5 na Defesa e tem suas resistências a dano reduzidas em 10 pontos, até o início do segundo turno seguinte do portador. Vontade anula (DT 27).
 
-IV — Sentença da Negação. O portador escolhe uma habilidade paranormal do alvo, impedindo sua utilização até o início de seu próximo turno. Esta sentença não afeta características inerentes ao elemento ou poderes de Relíquias. Vontade anula.
+###### IV — Sentença da Negação
+O portador escolhe uma habilidade paranormal do alvo, impedindo sua utilização até o início de seu próximo turno. Esta sentença não afeta características inerentes ao elemento ou poderes de Relíquias. Vontade anula.
 ##### PADRÃO ❖ SUPRIMIR LEMBRANÇA
 Reina interfere nas lembranças recentes do alvo registrado em seu grimório, causando 4d8 de dano mental. O alvo deve realizar um teste de Vontade (DT 25). Se falhar, fica Confuso. Se passar, sofre metade do dano e evita a condição.
 
 ##### PADRÃO ❖ TRANSCRIÇÃO DA EXISTÊNCIA
 Ao presenciar a manifestação de uma habilidade, o portador pode gastar uma ação padrão para registrar no Grimório as informações responsáveis por sua existência e funcionamento. Uma vez registrada, a habilidade pode ser reproduzida através do Conhecimento, independentemente de sua origem, elemento ou natureza. O Grimório pode armazenar até três habilidades simultaneamente
 ##### COMPLETA ❖ REESCREVER INFORMAÇÕES
-Reina utiliza os registros do grimório para interferir na consciência do alvo registrado, causando 6d10 de dano de Conhecimento. O alvo deve realizar um teste de Vontade (DT 25). Se falhar, fica Atordoado por uma rodada. Se passar, sofre metade do dano e evita a condição. Reina pode utilizar esta habilidade uma vez por cena.
+Reina utiliza os registros do grimório para interferir na consciência do alvo registrado, causando 6d10 de dano de Conhecimento. O alvo deve realizar um teste de Vontade (DT 27). Se falhar, fica Atordoado por uma rodada. Se passar, sofre metade do dano e evita a condição. Reina pode utilizar esta habilidade uma vez por cena.
 ***
 
-##### RITUAIS — DT 25
+##### RITUAIS — DT 27
 - Amaldiçoar Arma (Conhecimento).
 - Perturbação.
 - Hesitação Forçada.

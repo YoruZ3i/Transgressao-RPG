@@ -40,77 +40,35 @@
             }
           },
           {
-            "id": "8f2d9c1fa7b76c39",
+            "id": "062a47572c70b8b3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Morgana Bellini.md",
+                "file": "Perfil.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Morgana Bellini"
+              "title": "Perfil"
             }
           },
           {
-            "id": "e06df143a01f1cad",
+            "id": "e75521434f1a76b1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rádio Vale Livre.md",
+                "file": "Rádio Serra Alta.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rádio Vale Livre"
+              "title": "Rádio Serra Alta"
             }
           },
           {
-            "id": "51dd03344417b36a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Alice S..md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Alice S."
-            }
-          },
-          {
-            "id": "16fea3a26af066ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dante Davo Ficha.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Dante Davo Ficha"
-            }
-          },
-          {
-            "id": "c164ac0cf0606e24",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Thalia.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Thalia"
-            }
-          },
-          {
-            "id": "67dcdd125717b846",
+            "id": "b994eff39a39685b",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -124,119 +82,7 @@
             }
           },
           {
-            "id": "cceb477ce20b380c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Relíquias.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Relíquias"
-            }
-          },
-          {
-            "id": "02ae71fae0b89f6b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Grupos da Exegese.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Grupos da Exegese"
-            }
-          },
-          {
-            "id": "ee2ff4e22d0357de",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Elemento de Tentação.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Elemento de Tentação"
-            }
-          },
-          {
-            "id": "cee45d2b89091b36",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sinos de Tenebris.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sinos de Tenebris"
-            }
-          },
-          {
-            "id": "26c0c9e834cb6884",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sinos de Tenebris.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sinos de Tenebris"
-            }
-          },
-          {
-            "id": "44f06bc111a607e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Primeiro Véu — Predestinação.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Primeiro Véu — Predestinação"
-            }
-          },
-          {
-            "id": "bf7d16a7a3ab1d4e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Prompt para criar imagens.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Prompt para criar imagens"
-            }
-          },
-          {
-            "id": "5283331d9525ca45",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Ordo do Realitas (Base).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ordo do Realitas (Base)"
-            }
-          },
-          {
-            "id": "091219e44e78d71c",
+            "id": "7e46517be4994fa0",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -250,21 +96,21 @@
             }
           },
           {
-            "id": "d807e8c09de82993",
+            "id": "d910efd808e2b5c0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Anátema Paranormal.md",
+                "file": "Sofia Almeida – A Esquecida.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Anátema Paranormal"
+              "title": "Sofia Almeida – A Esquecida"
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -357,7 +203,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Anátema Paranormal.md",
+            "file": "Inimigos & Boss.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -424,33 +270,34 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "d807e8c09de82993",
+  "active": "b994eff39a39685b",
   "lastOpenFiles": [
-    "Mecânicas e Criações.md",
+    "Sofia Almeida – A Esquecida.md",
+    "Sofia Almeida.md",
     "Grupos da Exegese.md",
-    "Morgana Bellini.md",
-    "A Colecionadora Bellini.md",
-    "Inimigos & Boss.md",
-    "Ordo do Realitas (Base).md",
-    "Primeiro Véu — Predestinação.md",
     "A Exegese/Exegese.md",
-    "A Exegese/Estagnação.md",
-    "A Exegese/Verdadeira Face.md",
-    "Sinos de Tenebris.md",
-    "Elementos.md",
-    "Elemento de Predestinação.md",
-    "Elemento de Destruição.md",
-    "Elemento de Percepção.md",
-    "Prompt para criar imagens.md",
-    "Elemento de Intenção.md",
-    "Elemento de Transmissão.md",
-    "Lor dos Personagens.md",
-    "Campanhas.md",
-    "Elemento de Tentação.md",
-    "Rádio Vale Livre.md",
     "Ordem Paranormal — A Exegese.md",
-    "Elemento de Medo.md",
-    "Elemento de Morte.md",
+    "Campanhas.md",
+    "Inimigos & Boss.md",
+    "Mecânicas e Criações.md",
+    "Perfil.md",
+    "Grupo do Conhecimento Lor Geral.md",
+    "Rádio Serra Alta.md",
+    "2026-12-18.md",
+    "Damião Salles.md",
+    "O Perseguidor do Impossível.md",
+    "Noite 2 — Tárde do Sete Pele.md",
+    "Rádio Vale Livre.md",
+    "Noite 3 — Noite dos Loucos.md",
+    "Paula Neral.md",
+    "Paula Nearl – A Inesquecíveis.md",
+    "Reina Brian.md",
+    "Reina a Caçadora.md",
+    "Aurelian Voss.md",
+    "Aurelian Voss – A Verdade.md",
+    "Outro Lado.md",
+    "Adaptação Paranormal.md",
+    "Anátema Paranormal.md",
     "Sem título 2.base",
     "Lana Lancaster.png",
     "Crescimento de Agressões.png",
